@@ -1,0 +1,195 @@
+{
+  "schema": "hardbench-evaluation-policies/v1",
+  "policies": {
+    "default": {
+      "description": "HardBench 评估方法的默认策略：一次完整构建加一次定向修复（2 轮）；只扣下受缺陷影响的原子；准备阶段冻结页面时钟；触发条件沿用冻结规格原文。需要第二次定向修复的题按题或按次开启 3 轮。",
+      "settings": {
+        "advisory_model_rounds": 2,
+        "withhold_scope": "atom",
+        "freeze_clock": "preparation",
+        "shared_trigger_scope": false,
+        "native_prefix": false,
+        "adaptive_long_wait": false,
+        "segmented_cases": false,
+        "adaptive_held_keys": false,
+        "actor_key_guard": false
+      }
+    },
+    "legacy-v5": {
+      "description": "Legacy evaluation with scene-level withholding and a running page clock.",
+      "settings": {
+        "advisory_model_rounds": 2,
+        "withhold_scope": "scenario",
+        "freeze_clock": "never",
+        "shared_trigger_scope": false,
+        "native_prefix": false,
+        "adaptive_long_wait": false,
+        "segmented_cases": false,
+        "adaptive_held_keys": false,
+        "actor_key_guard": false
+      }
+    },
+    "per-parent": {
+      "description": "在默认策略上把取证单位从整轮改为父条款：每条父条款单独写方案、审查、执行、判分，一条出错只影响自己；判分规则、汇总规则和算分不变。",
+      "extends": "default",
+      "settings": {
+        "evidence_unit": "parent"
+      }
+    },
+    "per-parent-reacquire": {
+      "description": "在 per-parent 上加一次补采：第一次评估已判分但没判出的父条款，带着“缺哪项证据”再完整评估一次；第二次判出才采用，判出的父条款不重跑。",
+      "extends": "per-parent",
+      "settings": {
+        "reacquisition": "undecided"
+      }
+    },
+    "per-parent-anchored": {
+      "description": "在 per-parent（不带补采）上改两处：审查读到的源码取证场景不再带主机已核实为未设置的字段（默认值不会被当成绑定扣下）；判分追加一段固定条文：原子比父条款多加的前置条件、取证方式、变量名不作为判未知的理由，原文没写容差时按固定默认口径读数，等间隔采样和游戏自身的因果结果算有效证据。判据（expected）和阈值不变，所有题同一段条文。",
+      "extends": "per-parent",
+      "settings": {
+        "source_review_view": "unset_omitted",
+        "judging_clauses": "parent_anchored"
+      }
+    },
+    "shared-trigger-scope": {
+      "description": "在默认策略上启用「共享触发范围」解读：同一父项的原子共用同一段触发流程时，每个原子只对自己 check 声明的观察项负责。用于 v5 导出时原子继承父项整段触发流程的题。",
+      "extends": "default",
+      "settings": {
+        "shared_trigger_scope": true
+      }
+    },
+    "per-parent-anchored-timed": {
+      "description": "Stop the page clock while deciding the next action in adaptive evidence capture.",
+      "extends": "per-parent-anchored",
+      "settings": {
+        "clock_during_decisions": "stopped"
+      }
+    }
+  },
+  "task_rules": [
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T003",
+        "T021"
+      ],
+      "settings": {
+        "clock_during_decisions": "stopped",
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T017"
+      ],
+      "settings": {
+        "clock_during_decisions": "stopped",
+        "segmented_cases": true,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T010"
+      ],
+      "settings": {
+        "clock_during_decisions": "stopped",
+        "segmented_cases": true,
+        "adaptive_long_wait": true,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T011"
+      ],
+      "settings": {
+        "clock_during_decisions": "stopped",
+        "native_prefix": true,
+        "segmented_cases": true,
+        "adaptive_long_wait": true,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T020"
+      ],
+      "settings": {
+        "clock_during_decisions": "stopped",
+        "native_prefix": true,
+        "segmented_cases": true,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T016"
+      ],
+      "settings": {
+        "advisory_model_rounds": 3,
+        "clock_during_decisions": "stopped",
+        "native_prefix": true,
+        "segmented_cases": true,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T009"
+      ],
+      "settings": {
+        "advisory_model_rounds": 3,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "default",
+      "tasks": [
+        "T062"
+      ],
+      "settings": {
+        "clock_during_decisions": "stopped",
+        "adaptive_long_wait": true,
+        "adaptive_held_keys": true,
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T025"
+      ],
+      "settings": {
+        "actor_key_guard": true
+      }
+    },
+    {
+      "policy": "shared-trigger-scope",
+      "tasks": [
+        "T091",
+        "T092",
+        "T099",
+        "T102",
+        "T110",
+        "T089",
+        "T090",
+        "T165",
+        "T122"
+      ]
+    }
+  ]
+}

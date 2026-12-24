@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>3DGameAgentBench Runner</title>
+    <link rel="stylesheet" href="./style.css?v=tasks-only">
+</head>
+<body>
+    <header>
+        <h1>3DGameAgentBench Runner</h1>
+        <nav>
+            <button class="nav-btn active" data-view="authoring">多轮运行</button>
+        </nav>
+    </header>
+    <main>
+        <section id="authoring-section" class="view">
+            <div class="authoring-hero">
+                <div>
+                    <h2>多轮运行</h2>
+                    <p class="authoring-lead">定义每轮用户任务，让 Harness 沿同一个工作区逐轮构建；每个 Checkpoint 都可直接在浏览器试玩。</p>
+                </div>
+            </div>
+            <div class="authoring-tabs" role="tablist" aria-label="多轮运行步骤">
+                <button type="button" id="authoring-task-tab" class="authoring-tab is-active" role="tab" aria-selected="true" aria-controls="authoring-task-panel">
+                    <span class="authoring-tab-index">01</span>
+                    <span><strong>轮次任务</strong><small>输入每轮需求</small></span>
+                </button>
+                <button type="button" id="authoring-build-tab" class="authoring-tab" role="tab" aria-selected="false" aria-controls="authoring-build-panel" tabindex="-1">
+                    <span class="authoring-tab-index">02</span>
+                    <span><strong>Harness 构建与试玩</strong><small>逐轮生成并打开每个 Checkpoint</small></span>
+                </button>
+            </div>
+            <div id="authoring-task-panel" class="authoring-panel" role="tabpanel" aria-labelledby="authoring-task-tab">
+                <div id="authoring-batch-host" aria-live="polite"></div>
+                <div id="draft-list" aria-live="polite"></div>
+                <div id="draft-workspace" class="hidden" aria-label="任务草稿编辑器"></div>
+            </div>
+            <div id="authoring-build-panel" class="authoring-panel hidden" role="tabpanel" aria-labelledby="authoring-build-tab">
+                <div id="authoring-build-empty" aria-live="polite"></div>
+            </div>
+            <div id="draft-dialog" class="draft-dialog-host" aria-live="polite"></div>
+        </section>
+    </main>
+    <script src="./app.js?v=tasks-only"></script>
+    <script src="./authoring_batch.js"></script>
+</body>
+</html>

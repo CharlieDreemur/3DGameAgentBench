@@ -1,0 +1,117 @@
+# 3DGameAgentBench
+
+**Evaluating Coding Agents under Changing Game Requirements**
+
+[Project](https://3dgameagentbench.github.io/) · [Leaderboard](https://3dgameagentbench.github.io/#leaderboard) · [中文说明](README.zh-CN.md) · [Runner](authoring_module/README.md) · [Scoring CLI](scripts/README.md) · [Scoring API](app/README.md)
+
+Can a coding agent change a game without breaking the features players already use? In 3DGameAgentBench, an agent develops one browser game over a sequence of requests. Each round starts from the existing workspace and produces a playable checkpoint. The evaluator runs the game in Chromium and checks behavior against supplied criteria.
+
+The [two-round example](examples/tasks/T001/) starts with a cube that rotates and scores a point when the player presses Space. The second request changes its color and adds a reset button. The new button should work, and Space should still score a point.
+
+## Benchmark at a glance
+
+The study covers **65 games**, **529 requests** and **25 model–harness configurations**. A game spans 5–11 requests. The table counts checks across one configuration's 65 delivered games.
+
+| Checks applied to the delivered build | Games | Functional modules | Checks |
+| --- | ---: | ---: | ---: |
+| Final-turn requirements | 65 | 199 | 580 |
+| Earlier requirements still in force | 61 | 244 | 491 |
+| Combined | 65 | 443 | 1,071 |
+
+An earlier requirement can fail at delivery because it never worked or because a later edit broke it. To distinguish those cases, test the earlier build under equivalent conditions and confirm the requirement still applies.
+
+This repository contains the **runner**, **evaluator**, and a synthetic example. Full benchmark inputs, official scoring packs and model submissions are separate data. The identifier `T001` below belongs to the example.
+
+## Quick start
+
+Use Python 3.12 or newer and [uv](https://docs.astral.sh/uv/). Run commands from the checkout root. The shell examples use Bash or Zsh.
+
+```sh
+git clone https://github.com/suyoumo/3DGameAgentBench.git
+cd 3DGameAgentBench
+uv sync --frozen
+uv run playwright install chromium
+```
+
+### 1. Run two requests locally
+
+```sh
+uv run arena-batch scan examples/tasks
+uv run arena-batch import examples/tasks --game T001 --harness builtin-python --concurrency 1
+```
+
+The built-in probe writes an HTML digest for each request. It tests the runner without a provider account. A successful run prints `rounds 2/2` and the result path. Open the HTML checkpoints to inspect the two snapshots. Use a coding agent for a playable implementation.
+
+```text
+OUTPUT_DATA/T001/builtin-python/<batch-id>/
+├── run.json              # adapter, status and completed rounds
+├── checkpoints/
+│   ├── cp1/index.html
+│   └── cp2/index.html
+├── final/                # most recent ready snapshot
+├── logs/
+└── token-usage.json
+```
+
+To browse checkpoints, run `uv run arena-authoring` and open [the local UI](http://127.0.0.1:8400). Port 8401 serves previews. The [runner guide](authoring_module/README.md) covers the controls, adapter setup, exports, and interrupted runs.
+
+### 2. Check the handoff to the evaluator
+
+After one example run, prepare the supplied [example evaluation pack](examples/evaluation/T001/) and validate the final checkpoint. Both commands run locally without a judge.
+
+```sh
+uv run python scripts/launch_eval_from_pack.py \
+  --runs-dir OUTPUT_DATA --pack-dir examples/evaluation \
+  --tasks T001 --output-dir results/demo --prepare-only
+
+shard=$(head -n 1 results/demo/shard_list.txt)
+uv run python scripts/run_folder_trajectory.py \
+  "$shard/prepared/trajectory.json" --preflight-only
+```
+
+For a single run, `results/demo/launch_plan.json` lists one submission and one final-turn shard. Its game root ends in `cp02`. Preflight verifies the input files and scoring specification. It produces no verdict. The pack launcher selects final-turn criteria. Earlier-turn checks at delivery require a separate matching suite.
+
+### 3. Run a coding agent and score its submission
+
+Use an isolated environment. External adapters can execute commands, modify files and incur provider charges. Judges may receive game source, prompts and screenshots. Keep credentials, evaluation data and unrelated files outside the agent's input tree.
+
+Install and authenticate a supported provider CLI, then choose an available adapter. The sample command uses Gemini CLI.
+
+```sh
+uv run arena-batch adapters --refresh
+uv run arena-batch import examples/tasks --game T001 --harness geminicli+default --concurrency 1
+```
+
+Set `RUN_DIR` to the exact `Result:` directory printed for that build. Verify `status` is `completed` and the expected rounds are present in `run.json`. A partial run can have a `final/` directory. Use a fresh output directory for a different submission, pack or judge.
+
+```sh
+uv run python scripts/launch_eval_from_pack.py \
+  --runs-dir "$RUN_DIR" --pack-dir examples/evaluation \
+  --tasks T001 --output-dir results/agent --prepare-only
+```
+
+Check the paths and judge in the launch plan. To score, repeat the command without `--prepare-only`. The default judge uses the authenticated Codex CLI. For a supported HTTP judge, see `--help` and [the configuration template](.env.example). Pass credentials through the environment or a local `--env-file`. Keep that file out of Git.
+
+The launcher starts an isolated scoring service and writes `summary.json` and `summary.md` on completion. Reuse the same command, inputs and output directory to resume. For multiple tasks use `--tasks all` with a matching pack.
+
+## Choose a workflow
+
+| Goal | Entry point |
+| --- | --- |
+| Run tasks, resume builds, preview checkpoints or export packages | [Runner and adapters](authoring_module/README.md) |
+| Evaluate final checkpoints from an existing pack | [Pack launcher](scripts/README.md#evaluate-a-final-checkpoint-from-a-pack) |
+| Score a model against a frozen JSON manifest | [Browser, source and specialist checks](scripts/README.md#evaluate-a-model-from-a-frozen-manifest) |
+| Reuse recorded evidence or recompute a report | [Rejudge](scripts/README.md#rejudge-saved-evidence) · [Rescore](scripts/README.md#rescore-saved-results-offline) |
+| Integrate with a local service | [Scoring API](app/README.md) · [Shared runtime](runtime_module/README.md) |
+
+**Reading results.** A scene criterion passes when all required cases pass. A failed case fails the criterion. Incomplete evidence can leave a case unresolved (`UNKNOWN`). The paper's Module Score averages products of fitted item probabilities across modules, using a joint fit over configurations. A single run's pass rate and the optional frozen IRT-DW2 report measure different quantities.
+
+## Tests and license
+
+```sh
+uv run python -m pytest -q
+```
+
+The tests use local fixtures, simulated provider responses and Chromium. The runner and the standalone scoring API both default to ports 8400 and 8401. Run them separately or configure distinct ports and data directories.
+
+Project code is licensed under [Apache 2.0](LICENSE). The bundled [Three.js](authoring_module/arena_authoring/vendor/three/) files retain their [MIT license](authoring_module/arena_authoring/vendor/three/LICENSE).

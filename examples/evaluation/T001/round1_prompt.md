@@ -1,0 +1,1 @@
+Build a small 3D sandbox in index.html with the supplied Three.js library. Place a blue cube on a light floor and a score of zero in the upper left. Each press of the Space key should add one point and rotate the cube by a quarter turn. Make the scene work offline.

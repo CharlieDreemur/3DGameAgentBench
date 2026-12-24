@@ -1,0 +1,10 @@
+[project]
+name = "arena-runtime"
+version = "0.1.0"
+description = "Shared harness process and invocation runtime for Arena plugins"
+requires-python = ">=3.12"
+dependencies = ["agent-client-protocol>=0.12,<0.13"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,3226 @@
+{
+  "schema": "scene-verified-vendor-manifest/v1",
+  "verified_on": "2026-11-10",
+  "policy": "Only exact SHA256 matches confer trust. Source paths, filenames and version strings never confer trust. Original runnable bytes are unchanged. Derived variants are separate and require all visible customizations to remain in model transport.",
+  "upstream_artifacts": {
+    "three@0.170.0": {
+      "url": "https://registry.npmjs.org/three/-/three-0.170.0.tgz",
+      "sha256": "4a608a355dcaba72e0e5383cdc814303f5b6060b43c238cdf6932dceb699238d",
+      "npm_integrity_sha512": "sha512-FQK+LEpYc0fBD+J8g6oSEyyNzjp+Q7Ks1C568WWaoMRLW+TkNNWmenWeGgJjV105Gd+p/2ql1ZcjYvNiPZBhuQ==",
+      "git_commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+      "repository": "https://github.com/mrdoob/three.js",
+      "package_repository": "git+https://github.com/mrdoob/three.js.git"
+    },
+    "three@0.185.1": {
+      "url": "https://registry.npmjs.org/three/-/three-0.185.1.tgz",
+      "sha256": "a2143f5bf978bd3470a51024b2b6bdd581913ba8f36ff1538d433f3a95adf2df",
+      "npm_integrity_sha512": "sha512-5aojFCXKwnjBRZvUnt3WFfEcvUJgkN5LlijRFN95hMy8WVkG4I0QNcJE+OuWvuJ0bOdStrbfXn0pkd6/QyiAlg==",
+      "git_commit": "2431a09f46f34c560bc8e44b33be0e567723d5b9",
+      "repository": "https://github.com/mrdoob/three.js",
+      "package_repository": "git+https://github.com/mrdoob/three.js.git"
+    },
+    "three@r128": {
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/r128/build/three.min.js",
+      "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+      "repository": "https://github.com/mrdoob/three.js",
+      "git_ref": "r128"
+    }
+  },
+  "files": [
+    {
+      "sha256": "af0232114c28d0b790053e66a49347ad4b0494a53bfda69a0935e32c5586ed1c",
+      "bytes": 12117,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/Addons.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/Addons.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1c972c3a5c29b62f85a51e3421def77c652e74b34d33b493f22a71eb1a5173ce",
+      "bytes": 2592,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/animation/AnimationClipCreator.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/animation/AnimationClipCreator.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "36b31607c3bf41d50f2db7f64ff42defe2a7189b259891d58e2b2d1de3d00baa",
+      "bytes": 9940,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/animation/CCDIKSolver.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/animation/CCDIKSolver.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4dfec80a9925730e7b2841a5075dcd81b5b56e2867a35ada4c3ef247a5bd21ce",
+      "bytes": 25313,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/animation/MMDAnimationHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/animation/MMDAnimationHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cfdfa1232e74a2c05c9f7dccb43ee5f44ef27d92b33a59062d810bdec7598ffa",
+      "bytes": 28310,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/animation/MMDPhysics.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/animation/MMDPhysics.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6e290d361b970f43b7d75a12cc0e8d57bb0d3c7ee29170d38e3b5da3c24962ce",
+      "bytes": 2358,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/capabilities/WebGL.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/capabilities/WebGL.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d17692b2df6bf4fafc8e9573e82184a2a5adcb264939a4878cf9bba5b929805e",
+      "bytes": 1077,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/capabilities/WebGPU.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/capabilities/WebGPU.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "819adb7b1f41e5fea6114a5d87e8dfd01525acb229a797f7be0b32c0af9a21d0",
+      "bytes": 80150,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/ArcballControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/ArcballControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ccfef01268154ff0e8bf9509325c59ee68fda9c69db1268ca3fa71503eefca50",
+      "bytes": 8380,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/DragControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/DragControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6097e3dfb4885cf043ed5ee6c573badbc1093ad99f90265582a16a00a1952b4b",
+      "bytes": 6698,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/FirstPersonControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/FirstPersonControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "da56652639f2539745676eeff9377c2e2b1f9a4dbc8993f6130351672f198e8b",
+      "bytes": 7717,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/FlyControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/FlyControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "83d22280adf0d68db4ca02e6ccafda13936a2aa11ed2ed9427bbb31c0f883772",
+      "bytes": 863,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/MapControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/MapControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e",
+      "bytes": 32134,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/OrbitControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/OrbitControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3bcdd5827137a5fe531735ad8785d909ba898a904829638c58f1d7961bc38888",
+      "bytes": 3555,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/PointerLockControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/PointerLockControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5ec947668c3744d7852d06519c34270acb588a4b2bf56a0bf01cedae7ce0e931",
+      "bytes": 18367,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/TrackballControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/TrackballControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9848ad589dfcf5f3769d0836472cb37cc46e6e0b36eb42ebcf7c898d0072e8ec",
+      "bytes": 41663,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/controls/TransformControls.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/controls/TransformControls.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "00fee31a76add3eaae58dd4dcfd8250238aa5159fcaceac84928eb1ee6cee1b5",
+      "bytes": 9303,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/csm/CSM.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/csm/CSM.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "480f52c5e8fd6770ee70a73dfb9452b581209e0fd3355278bf2ac6c76edb156a",
+      "bytes": 2824,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/csm/CSMFrustum.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/csm/CSMFrustum.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "745efb8b8465950696ec0fb1d656d0366f1d4300283c52a31b331afcde7a4987",
+      "bytes": 5866,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/csm/CSMHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/csm/CSMHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "56fcdf2ae6e33368da2fef9e4c3a5c14a83c1b2f5e6973216fab52e0d1a4f755",
+      "bytes": 10726,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/csm/CSMShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/csm/CSMShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2dca956e096fa01b008e165c69ddbdded37e07627e13eb7c0a8972712d6ba337",
+      "bytes": 10378,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/csm/CSMShadowNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/csm/CSMShadowNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7a885b15e2078fac929b6a69fce7e1ebe9a0fa1163c2fcc58fc2d49e16f42a19",
+      "bytes": 7326,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/curves/CurveExtras.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/curves/CurveExtras.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4fc55e96461c026087aaaed056ae8f31f4eaf320a3c193de5f744578c77940cb",
+      "bytes": 2534,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/curves/NURBSCurve.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/curves/NURBSCurve.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3497055fb57038a81f94c7114d11116af2b82141aac3e608255e47c285276b28",
+      "bytes": 1296,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/curves/NURBSSurface.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/curves/NURBSSurface.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "0abeeab213f423c6ea7170abe045e6d27d63c0a1164e67de1da881e0e5c7480f",
+      "bytes": 9150,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/curves/NURBSUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/curves/NURBSUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "68af73026dc14a8c65f9919c40545911687b1bcc91ce690960ff099608aa61f6",
+      "bytes": 1655,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/curves/NURBSVolume.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/curves/NURBSVolume.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "671cd74a8420c3829719869941578bf45fd961240f19f1bb3292d86c1e03f5b7",
+      "bytes": 3374,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/effects/AnaglyphEffect.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/effects/AnaglyphEffect.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "99412db5e96c576a0952b4b542d67c1f201b54c4a05619519711061ddc58b4af",
+      "bytes": 6077,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/effects/AsciiEffect.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/effects/AsciiEffect.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "47e32c04cad992957d6551cae361c6649a546f7e02bc1f2bb5c3971a00fd5698",
+      "bytes": 12954,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/effects/OutlineEffect.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/effects/OutlineEffect.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cccf80e3609b60413bff76874373eeab9fa2356c0831434f9f4dc0257fe24f51",
+      "bytes": 2545,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/effects/ParallaxBarrierEffect.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/effects/ParallaxBarrierEffect.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "da1ba4385a64f364d293ce100a99b48fc4fc50d0f7089f937e202a42574dadd2",
+      "bytes": 3549,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/effects/PeppersGhostEffect.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/effects/PeppersGhostEffect.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "dcbd00ce27672ad7c6480f8cfbc97dc1572308d312fa00bc6a4ab0ee00704d72",
+      "bytes": 1276,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/effects/StereoEffect.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/effects/StereoEffect.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "66105772567af7dad5722c8064e76fbd0940de967b091d2ccb21e64336e8acf5",
+      "bytes": 1335,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/environments/DebugEnvironment.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/environments/DebugEnvironment.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "85869bdd22f7cf0b22e68dcefe6cb710480af0f5c901a76f7a7764fd07fc8014",
+      "bytes": 3606,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/environments/RoomEnvironment.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/environments/RoomEnvironment.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4bee5dab62596fde2a0c50a897af673f4c5919acd77238cdb1ad29b009b588b4",
+      "bytes": 6673,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/DRACOExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/DRACOExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "119b49aae85e1b904a8f0ba1fe9104da052e8cd37b31b75b6c23120f98a17382",
+      "bytes": 13056,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/EXRExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/EXRExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "76526d2be01c3fdf17c8efcf7c1c67dfd1ef30ede3196865eb69fa49196f80aa",
+      "bytes": 81884,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/GLTFExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/GLTFExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5711f67c3f477ec60df9a98eb3bf93fc9afb455fd624237cefa979999e101b32",
+      "bytes": 7571,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/KTX2Exporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/KTX2Exporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8ebac7d953106021cf22e65cb32a563a2e9daa1902774ec51f3dce69dfb2f362",
+      "bytes": 4250,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/MMDExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/MMDExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "66390a529d3c24246258cd62e255e4b3910624d9ccdf8a502ef7e49043672eaa",
+      "bytes": 5454,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/OBJExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/OBJExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b1bb48293a57004f8809417b54a4e88def69e3b5ad028ec66202f680e9c40992",
+      "bytes": 12108,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/PLYExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/PLYExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d64440877b68a973c9c2fe6a0474c9c9ab996a12f1fa835fbc4ffa29158f176b",
+      "bytes": 3890,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/STLExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/STLExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "70489f9bca7aed4f6e5b3bcdb2accc446816059aacdd68f3f20ae6caeb38fd10",
+      "bytes": 18991,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/exporters/USDZExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/exporters/USDZExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b4c04e901e226796034404a4b1e28867ad12d274da44bddd2962723e2fe2ae18",
+      "bytes": 1968,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/BoxLineGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/BoxLineGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9bcf80281a538592fbac81507628adf2c8450dd52f15530492725d76085ebf92",
+      "bytes": 1035,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/ConvexGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/ConvexGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "884737788b3478472186472f6315f37412b41132f90df82ec6d8700ffa1e57fd",
+      "bytes": 9217,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/DecalGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/DecalGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cf08f5a715f853a8c808667704736409b736ae0815b1df1d0192f98bbbc7e479",
+      "bytes": 2894,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/InstancedPointsGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/InstancedPointsGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "110bf0196d733aa1db044f8fb765a783d32fd41f275d2ffa1d20a576ee05669c",
+      "bytes": 5472,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/ParametricGeometries.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/ParametricGeometries.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4522829cc0495d66f0c32af2139b002c0990c74b99b44209a68e3b55c62e89fe",
+      "bytes": 2478,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/ParametricGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/ParametricGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d20aeaf7077c459a8d952d215738d7b44fba028440bb862d84b622a34f0c80bb",
+      "bytes": 4625,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/RoundedBoxGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/RoundedBoxGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "42af94c527f45e54883e3c023fb687dabe0035472a5a5e0e6ae0fbb6a4315d76",
+      "bytes": 19497,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/TeapotGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/TeapotGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8d521febde27408b8b4bce887936445bfd801521147e63dc3b1f7ac1d066857c",
+      "bytes": 1572,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/geometries/TextGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/geometries/TextGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e1beec8084c4132138179ef7ed75920691bb6e1aaafe50b2559bf4f56e958127",
+      "bytes": 2708,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/LightProbeHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/LightProbeHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "053a4f16dad804ac6961abc9b503a42380dec94c6d3475ea926713ffaa114b36",
+      "bytes": 1299,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/LightProbeHelperGPU.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/LightProbeHelperGPU.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5663aac925f4dc145c5515be021b8f36ba3954e3581e0ff9f353620544ef1715",
+      "bytes": 1976,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/OctreeHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/OctreeHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "265a41b8ac2e7ce803c3c09f6ba67dcf4fa73802bfcad2630fc56551f6c0ae7c",
+      "bytes": 2712,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/PositionalAudioHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/PositionalAudioHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "20ff68a6715dff48336dabae386bdbf2c9667f86251e8ce899579cf0ce15d7a3",
+      "bytes": 2051,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/RectAreaLightHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/RectAreaLightHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2de622986b2fb17bca5c2670647ad2a96d618025a44bc5a0f51d96ca07dd5319",
+      "bytes": 4438,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/TextureHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/TextureHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "38ab31baf7d4f49ad819a5151deb47619547b627f43ea988088b2f562c908fcc",
+      "bytes": 3415,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/TextureHelperGPU.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/TextureHelperGPU.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5a6a349af20f191330b292722b52676f6205d8db1253d68f1cbefd5630244cba",
+      "bytes": 1811,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/VertexNormalsHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/VertexNormalsHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "383a4bdf92e0760f9404b6bb06e188345f175c6fa020bae58ada760b170d3b46",
+      "bytes": 1659,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/VertexTangentsHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/VertexTangentsHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2898eeb913e3f125e185b2e9e0e91c0cc278b676b3bad4cfb0afbe6e8a5446c5",
+      "bytes": 8611,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/helpers/ViewHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/helpers/ViewHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cfb5d7c0cb431f4fe3aaeaa531a5f5d221e60a30e60422757eb9bc5044421ebe",
+      "bytes": 12871,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/interactive/HTMLMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/interactive/HTMLMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a274946a4b7f04cdb0fff14a983e430e574298ad684720b4c25a24c2fc152d5b",
+      "bytes": 2463,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/interactive/InteractiveGroup.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/interactive/InteractiveGroup.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "09aeaa40f1dc2df211606ae550a79d1eadb6affe40a5b9d953b5fa43118f41fb",
+      "bytes": 6139,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/interactive/SelectionBox.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/interactive/SelectionBox.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "833d1eaec340c24547899d16d9ce14dc3968487997f8b73e1b726c28ba8536f1",
+      "bytes": 2579,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/interactive/SelectionHelper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/interactive/SelectionHelper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3fa63c584d4732f72b954c5ea105f1faca99559c95c57ce7bb738d3497f98228",
+      "bytes": 393768,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/ammo.wasm.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/ammo.wasm.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+      "bytes": 57529,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/basis/basis_transcoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/basis/basis_transcoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "026047366a9bdd0961eb79857fd5d84db204589942193012aabe7e3bee381045",
+      "bytes": 157440,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/chevrotain.module.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/chevrotain.module.min.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "30e4d486fa020737af10e3c56197693e5b904bdc05b8bfa5d7b06751dec6da04",
+      "bytes": 719410,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/draco/draco_decoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/draco/draco_decoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d5c653caf242556ddff9370e86979b8b5c6131bc196be388698a85dc2e1bb59b",
+      "bytes": 928718,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/draco/draco_encoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/draco/draco_encoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8",
+      "bytes": 58763,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/draco/draco_wasm_wrapper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/draco/draco_wasm_wrapper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8625489da79a805f4f2a7d511c3e52d8b4085608a9d2a4d5f4f9de5db0aea04f",
+      "bytes": 512465,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/draco/gltf/draco_decoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/draco/gltf/draco_decoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6d4132d7b68d26d20a43a1ed59ff4b4a694fbaad41b339158db050dbd0e68f56",
+      "bytes": 954360,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/draco/gltf/draco_encoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/draco/gltf/draco_encoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+      "bytes": 58456,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f3ad24a3c35afaa75b0d84898ab8f25e86ddc3f48a7adb05432a3e506518cb32",
+      "bytes": 45516,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/ecsy.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/ecsy.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "209a4412eb48ce609edb4391992a792ffcc3983d30ee7e2b0b89a8c470f3cd8a",
+      "bytes": 89384,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/fflate.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/fflate.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "34a3a68f08db30a353802c5a762c5dcd89a168a1b56567019ef4a7563ceaf4d4",
+      "bytes": 19440,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/ktx-parse.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/ktx-parse.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5e31e7fc4d3a1268550b948463eabe06c7a6c03c158ccb99c78616d2c9682518",
+      "bytes": 29526,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/lil-gui.module.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/lil-gui.module.min.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4f83b7691f4ba3c4e4c7eec45af7c55814012cab3683811dc5eda088e12cbe5a",
+      "bytes": 476971,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/lottie_canvas.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/lottie_canvas.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "01f48524f4bac6141eaba07e94cc36e7ee56f311796fa6117c159842941b0468",
+      "bytes": 24850,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/meshopt_decoder.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/meshopt_decoder.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a27a8e3c71d2d47eab93c57e84d9190925df42cdbd820e07be15c8edc789c7ca",
+      "bytes": 48525,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/mikktspace.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/mikktspace.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "77562d8a91949633814a6ce1f4060dcb95b1a672e8549f41e6524eb6f1c30c68",
+      "bytes": 158598,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/mmdparser.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/mmdparser.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c2d631f67ff39ef82abccb21f680e1f64337b63ebe744d2b39d779e27c28c7bb",
+      "bytes": 13492,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/motion-controllers.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/motion-controllers.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6897287898532ec3b9e33e1db73bdd9fd3c6131101ea0c0f62da000a0584b2fb",
+      "bytes": 467478,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/opentype.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/opentype.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f69a7f3173b088188a936ef203da9fc74175dee3443ca7804a060b3f19efc6c8",
+      "bytes": 3951,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/potpack.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/potpack.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d596c47905b9c5b63c418de158f26e3f71b1957aed19478e135e05801c6fcb85",
+      "bytes": 142554,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/rhino3dm/rhino3dm.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/rhino3dm/rhino3dm.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "62ee449c1f24327fb0b68fc550e261ea5379c844c079a4cd643438001cc97837",
+      "bytes": 142396,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/rhino3dm/rhino3dm.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/rhino3dm/rhino3dm.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2c71a2f70e89c69e46c2e285fb171bac3dcfd498a85400e94ad5aaf6044ffc06",
+      "bytes": 3514,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/stats.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/stats.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a3b63a8038ed712471310583d91ba8c0afb29dfd99ab80e41afca354f69ed4ff",
+      "bytes": 5545,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/surfaceNet.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/surfaceNet.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b61c18c59bff9810f43d5750849fde620b225ff4e9013dc51bcece4b027d69a9",
+      "bytes": 32316,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/tween.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/tween.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "728b196cb49f7349abc4055df9ad8e1e99f93fddeb22e1fb2334436c9997adeb",
+      "bytes": 100835,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/utif.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/utif.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5cbf818e842628a4464e748594a6deae18ceddda3c2f541e7b3a0ff5fc7611e2",
+      "bytes": 39754,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/libs/zstddec.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/libs/zstddec.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7d348ecc2f0f592e58992e961ad75f0cada01b13b929f3acaa79382965d8ed02",
+      "bytes": 263,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lighting/TiledLighting.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lighting/TiledLighting.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6effd9a100622a63c159132e95207ed31cf35e524179b679483500d160753817",
+      "bytes": 6480,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lights/LightProbeGenerator.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lights/LightProbeGenerator.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "438c9aa76f101f1f515e09ce674fb062a3ea04d33fc2d0320b0b9755fd17f5d2",
+      "bytes": 314097,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lights/RectAreaLightTexturesLib.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lights/RectAreaLightTexturesLib.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b35b74887bd558a05cd39be33e278a37852187591161f10ad5d96c9c2893343c",
+      "bytes": 516,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lights/RectAreaLightUniformsLib.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lights/RectAreaLightUniformsLib.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f926f3c903983abbf10e7a30dc5908df71dc6a20117eb67f0f758344d4a76f93",
+      "bytes": 433,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/Line2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/Line2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b7e1952c8891dc7840a9119ce03eeb547825663c831851bd73baf305d4c61c46",
+      "bytes": 1458,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/LineGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/LineGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4a58808a6e3a48f2a98eb2a410022ae648f801eaae89d457fcd662b077a7cf27",
+      "bytes": 10986,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/LineMaterial.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/LineMaterial.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9dcce823f86d7f00c4faa8c80ea3833fa86bf4957f394a1f64f3b126f6eea661",
+      "bytes": 9607,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/LineSegments2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/LineSegments2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "213a12e0e1ea878495d4998817cb83b1945441f19194267dba108c3a9e8f31ac",
+      "bytes": 4693,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/LineSegmentsGeometry.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/LineSegmentsGeometry.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1c44a60a582e155c8688239a70ef2fb81f799ce257e0a7657385d3a75bce9d68",
+      "bytes": 1863,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/Wireframe.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/Wireframe.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "bf802669f6711de43ab351adaa0979ce55a4024db1aa5af48af3355a1adf9d84",
+      "bytes": 419,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/WireframeGeometry2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/WireframeGeometry2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f03fd2650ee891ab6c179fa1c487093502f2260fd9f02a1ced258cf381ade8c3",
+      "bytes": 412,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/webgpu/Line2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/webgpu/Line2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "73aa5ebe9c93c763f99db44fd0de12ff0db47f20fc6f599afcb3174dcda49bf9",
+      "bytes": 9301,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/webgpu/LineSegments2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/webgpu/LineSegments2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "98bca01223d43ab04bfab48a488f0c673c6db79ce0317620d7fb44491093b571",
+      "bytes": 1548,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/lines/webgpu/Wireframe.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/lines/webgpu/Wireframe.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e2e14b6e303a1da3a31c1865afa5b15b4856aa2d241eebf2b6ae54f256146ed3",
+      "bytes": 37524,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/3DMLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/3DMLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "814e4105f863699f89081667e1e5ed3c907c722f57be8897e83fd7ae75685ab4",
+      "bytes": 37140,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/3MFLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/3MFLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d42cb6c70cf28f51ca8517a6f340205b16d92f124b574d5ac613ebdec799aad5",
+      "bytes": 10668,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/AMFLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/AMFLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7a991d754a320a824fe04ee5f9a974bc3b016d1554453ec0b276c1d4070bae00",
+      "bytes": 9019,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/BVHLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/BVHLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f306e36d44e80cad00db4e978f9e19dd720c849bd979569dfa95dc1e4348bf1a",
+      "bytes": 84013,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/ColladaLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/ColladaLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "29cf8ee9593bcf20a8bab28c9cda1861fbcd7eea9d21ba90cf766fd6fd09b027",
+      "bytes": 7161,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/DDSLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/DDSLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8a90b39b6c0d7faa70410cdd19348029a83a9f2d5f71e11b665a5f48330a4c72",
+      "bytes": 13699,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/DRACOLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/DRACOLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9ab29edbe812c6f48fd70910643d15433d5efcd0e4e2a2ca24b2bcb9a7eefe6b",
+      "bytes": 61180,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/EXRLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/EXRLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "67575e554e5cde301dc7275c5c29f12b3fe9431484bbcfdaea51fcd5108e83c4",
+      "bytes": 102995,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/FBXLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/FBXLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1f0da5a44cf7051a4a3b348dc483315e48fb90fb9b85898d0dd3cb077afe30d8",
+      "bytes": 3204,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/FontLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/FontLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a9c814a6a8297552aca0d650e376c7c02d05e000c1b57e047473dc1eaa2d6863",
+      "bytes": 5409,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/GCodeLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/GCodeLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+      "bytes": 110273,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/GLTFLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/GLTFLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "078ae037f7bc25c2d0dd4db1876714cd49578fe43363c38934606a37bf71c7ff",
+      "bytes": 2183,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/HDRCubeTextureLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/HDRCubeTextureLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7ee2b5e4d3364d622277b87cd175bf57c4b843814a753c743ca6623d9683d843",
+      "bytes": 7096,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/IESLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/IESLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2a979b6980e9005d3323b11f9beddc5ea9bb4bd9528fb8347529ce3cd2506abb",
+      "bytes": 2211,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/KMZLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/KMZLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "fbf80e9b0237ffe2e58132d3fcb124a4a62fbd17f9716418ccf865708c2344df",
+      "bytes": 27164,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/KTX2Loader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/KTX2Loader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "17f37655f2b0f9c21cff79b1d282ef99a832a07d617252bb6ecfd438f94d7018",
+      "bytes": 6450,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/KTXLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/KTXLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b3a5d388bcd4868fb009a643df0b9bcf6ff512aa80fe986bd0774de492b1b1c4",
+      "bytes": 54508,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/LDrawLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/LDrawLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4bd3284b6bb2e545919e6e23f04d09855c5577a9e517b1dab22aa598a89b126a",
+      "bytes": 3754,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/LUT3dlLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/LUT3dlLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ac574c5fe468b28075417d16392d707f8a0c610cb93ba576b306d2905e40ef36",
+      "bytes": 3181,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/LUTCubeLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/LUTCubeLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d2d21264650eb610d25baf3c8fb705da2007ed45c3785b4f395605aaebc59683",
+      "bytes": 2894,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/LUTImageLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/LUTImageLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7f870f3d6cb08bfc1e599beb7124950029e6cb179208d095ad992796f55f5395",
+      "bytes": 23543,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/LWOLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/LWOLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "fcef3cdcd942c3dfffd273d8349078f00820d0b0d9b1f5b64a3de7c3ae3e2098",
+      "bytes": 1521,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/LottieLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/LottieLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "041209718f22166b6d2c3133b54e009b33e085d56c4458b38c9bb818ccd73dff",
+      "bytes": 12372,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/MD2Loader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/MD2Loader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b39dd6679452c11386c0128c059e5aa8325224b0b07efa609f5d3a1f8c7a4d04",
+      "bytes": 2304,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/MDDLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/MDDLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ea805ba7f189b335572be9604d132371d76a1295b7f2bbceffe481986cea4839",
+      "bytes": 52572,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/MMDLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/MMDLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6e0819c7be4ed1d30205eb3003b149ccbc6e018602fe460d297a7393d4f712ef",
+      "bytes": 10697,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/MTLLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/MTLLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "eb203d1b3acfdda7e119dbf8dc901ff8a5104e951a10f3bd1733ac3d75f7fbbf",
+      "bytes": 18304,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/MaterialXLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/MaterialXLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "dd1b6528fa0ac6be5dfb7d2971e2a063aa33d7644e0dff478c3af5a9c4669859",
+      "bytes": 13481,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/NRRDLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/NRRDLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d7623bf8959fdbb95302730d5fe1510484b6d16ed975c90f43312ee57546c540",
+      "bytes": 21194,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/OBJLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/OBJLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3c01ec1cbc6c0e36fa18709ded49d36f06bd63a1c5deef9055bcc3dadc8a8b96",
+      "bytes": 12344,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/PCDLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/PCDLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8518a2592d2a2b7c37c808b6c2609c91e586fb547abbf9ccaa93cfd223d6cae1",
+      "bytes": 6881,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/PDBLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/PDBLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9361ab8f82e88f827f65f9800b1dc8cceea5f84be81b3815afef502bfe65065f",
+      "bytes": 16639,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/PLYLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/PLYLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e7efb2230ae0d31a36da4225532c09bee037d6e34524748859e1c3ddc12e45ad",
+      "bytes": 4718,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/PVRLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/PVRLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f0e87d0008d9484d31358b32befd1bf80e4301f77573cc9a7cf7d871cc3f64b4",
+      "bytes": 11377,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/RGBELoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/RGBELoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6da56090879d081f2e378b5b843f7ec2b450e8a2cefba9ed4b76dfe66da17705",
+      "bytes": 28516,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/RGBMLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/RGBMLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a0a83c88b269c94e25b690fae770d350c4728c81853195186976be7af0f8a3b3",
+      "bytes": 10043,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/STLLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/STLLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7839736ad83df8c25d339f2c1e3b7f49c595e4d444b54905f26bece24702f51f",
+      "bytes": 69698,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/SVGLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/SVGLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "dd0989eea0aef821a515ec0f9602cad26ea5290589e7ca779eb9b2b80f6dfb37",
+      "bytes": 24660,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/TDSLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/TDSLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ce938459ed99d5234f9665270cca8552464d0d1703a094e49760631e6b14c7a3",
+      "bytes": 11150,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/TGALoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/TGALoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "985882df773cc536fd3d2f7630830ef431ab7812770bf5bd684fc482ecb261b3",
+      "bytes": 572,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/TIFFLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/TIFFLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "726398fbbf9e913c35139d13be0405a01fee4acb243efb16765b15cd26b9cb3c",
+      "bytes": 4212,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/TTFLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/TTFLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b781c5ffc37d3184666bf10b2f7ab822df0841d02313052258f8af1cd061b368",
+      "bytes": 18770,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/USDZLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/USDZLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3f2d0bbc7a937e201d44edb73771653da1bb222364a90795ced6a0a00c4c0a96",
+      "bytes": 13431,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/UltraHDRLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/UltraHDRLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2b50de8dd21dcd108717b4b5cadd6a5662e70705121172de1b091b416ba425e5",
+      "bytes": 8913,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/VOXLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/VOXLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "0e8827f3d2e9644bde7bf202c17c7ed2773f4bbf59774ec9f026fba86bf760e3",
+      "bytes": 73366,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/VRMLLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/VRMLLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5595c37bd613e79d81c56e3253d240b57fbd8fea0923d94d57cc0a8c4d46a6ce",
+      "bytes": 28999,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/VTKLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/VTKLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "343b1e18f30adc913e5e4ac081e62624ad2dbd0b8ff6f1d7b01435f6c6084770",
+      "bytes": 1927,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/XYZLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/XYZLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ed5c4469d64ec5abb311eb7d11ef92f178a206d96647fe0b7c5241d0d6f54a53",
+      "bytes": 26544,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/lwo/IFFParser.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/lwo/IFFParser.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8fd8159c6a4c91a421a667660abbaa83244ead6581586b65abbbe2ab4af5dec6",
+      "bytes": 10137,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/lwo/LWO2Parser.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/lwo/LWO2Parser.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6b56d4b581d40a1525f687273231b67c8bc6a4dbdedf7d544e6c8925e63c17c0",
+      "bytes": 9269,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/loaders/lwo/LWO3Parser.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/loaders/lwo/LWO3Parser.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "edc635850895dbec3606ccc4ee9f612e0d797824f3318010afdb70069053ead4",
+      "bytes": 3323,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/materials/LDrawConditionalLineMaterial.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/materials/LDrawConditionalLineMaterial.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c3a7a1221b99ca60eeb7c267235b3bdb76aa774f230b63ed994f852b97c78cfd",
+      "bytes": 2844,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/materials/LDrawConditionalLineNodeMaterial.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/materials/LDrawConditionalLineNodeMaterial.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5fb2b99cfaa26485e267a4c7c51669e49dc26c2488473709b961812d09196e27",
+      "bytes": 9948,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/materials/MeshGouraudMaterial.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/materials/MeshGouraudMaterial.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5e94c85ded126719a5dde433e016101638674718472cbf493413556a361a805e",
+      "bytes": 4134,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/materials/MeshPostProcessingMaterial.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/materials/MeshPostProcessingMaterial.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f95b66544e38da6046b2df81099f58a5f465942a332a5873ac873bfabbfbbae2",
+      "bytes": 1524,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/Capsule.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/Capsule.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3169304f8671c0cf3a566c79c7453e8fd309158a60360a4c9605bd23b47e1279",
+      "bytes": 723,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/ColorConverter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/ColorConverter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "56981604d66cccc26558c710afe08a15177030f8dd3842255d1cc53b4c9b7f3b",
+      "bytes": 2462,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/ColorSpaces.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/ColorSpaces.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "782e7e422c8d308cd686bacfd23356bda884f01727f9fc4a7a75bcff441bd1ad",
+      "bytes": 21832,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/ConvexHull.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/ConvexHull.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a199c945dcae1b0fd7db1503909c4d0da53b448461f4f96f2c8724b13f9bccc0",
+      "bytes": 2564,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/ImprovedNoise.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/ImprovedNoise.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "83e6f531c3d44bd57bdf6d8510fdd10f0eb48c89657f9e9af4c6e2557174cae8",
+      "bytes": 3765,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/Lut.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/Lut.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a31e980aee9b16b96568bd61514e78435cf6a50d4b8515fb9a90ae5e88c35ada",
+      "bytes": 5690,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/MeshSurfaceSampler.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/MeshSurfaceSampler.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "34469ec9dd12128fef91a41e3e2276b45717313ea7906c43a7c549cd7d0a7608",
+      "bytes": 10227,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/OBB.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/OBB.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "591e5eb2c37ef76223c36059070d3efb9441116f3b953937a7317634cfe23d24",
+      "bytes": 10556,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/Octree.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/Octree.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9b8d541b77b0ddc79afaa6a1de8941452c191b8b9006f04e7b8fc422e2b263f7",
+      "bytes": 14351,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/math/SimplexNoise.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/math/SimplexNoise.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "04f6f35a04bc275717e5f2282185bd7d537bf28f84df50a1f669efd9dc8b7a7a",
+      "bytes": 13577,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/ConvexObjectBreaker.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/ConvexObjectBreaker.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3b22e4b1879ba4e71099bb7639b906592f5a2bc62ee20e19fa48de06d38368f6",
+      "bytes": 11486,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/GPUComputationRenderer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/GPUComputationRenderer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3184e2c4b5a184a6e1595f7863e7d3b3f8c3c9ffa1f4674b31dfb4b5f943b6f8",
+      "bytes": 1188,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/Gyroscope.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/Gyroscope.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "10e2eab3db9b74c241c8b6dc1b3b06e077e30e07236a6f95f7fa452f5166f1b1",
+      "bytes": 5216,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/MD2Character.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/MD2Character.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c80e386a6e7e64628458f6f882feb475d2d3e115eb27a723324509e02da3c4b0",
+      "bytes": 11980,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/MD2CharacterComplex.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/MD2CharacterComplex.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cce50c2bce123d15eb23fe8f25b1bb1945c73f7215970135cab82dd8ea7a8e40",
+      "bytes": 1107,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/MorphAnimMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/MorphAnimMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "85cbad6cafff00d808a6f7a14fb726d3130ecd2c8906216186b59553419be952",
+      "bytes": 5459,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/MorphBlendMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/MorphBlendMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8938409e38770292247ae85fb828ad6ba7bb601c85f65a9966176c331ca07356",
+      "bytes": 11338,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/ProgressiveLightMap.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/ProgressiveLightMap.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "faaeddd0965b9de6f7917c278e63ca7b18dcab314bcc009739a17fc4dbc65070",
+      "bytes": 9327,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/ProgressiveLightMapGPU.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/ProgressiveLightMapGPU.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7820a7435fe043fef7f59ae022e6a9da3ce4d74db537b5674a1da200ef55595c",
+      "bytes": 13795,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/RollerCoaster.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/RollerCoaster.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "178a953d2e03bd7ec3f79199dbffd29828a3d8ad83fc02daa4d57dec34bd3901",
+      "bytes": 1937,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/Timer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/Timer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "fb35505ef9bb15a1bf01ebc8e207f7153102b50152616656af1edf4825f2c2e1",
+      "bytes": 4573,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/TubePainter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/TubePainter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "34cbd9f463af5f46f084facef87c3f0a31009a4b531eddc4638f633c7b2a9ef1",
+      "bytes": 13488,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/Volume.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/Volume.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "52bd0499344972c28d9a7ed384dca543e547e09546f3d3e2721eef0174629b51",
+      "bytes": 6272,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/misc/VolumeSlice.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/misc/VolumeSlice.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "43c5ca9c0749a5a3c9a012b28c4a3ba09c5c5872589591d75a20dc8d2d9aaf95",
+      "bytes": 9594,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/modifiers/CurveModifier.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/modifiers/CurveModifier.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d3b31e3d1b81c6172f7d094f79ba0b1d52bd167532e175a68c2bec470fa70002",
+      "bytes": 6614,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/modifiers/CurveModifierGPU.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/modifiers/CurveModifierGPU.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "27502f689c09249685d996067004825fc51db82d0b90bf584744102b76959789",
+      "bytes": 5296,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/modifiers/EdgeSplitModifier.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/modifiers/EdgeSplitModifier.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d9d4bd01d6d5f2a72b904b2c270bac132edaa9fc19b1522c023a42e8712383ef",
+      "bytes": 12228,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/modifiers/SimplifyModifier.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/modifiers/SimplifyModifier.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9dd9a093bc2485542eed9ec81fa8b9992dda4b06840f6c249884a6715c0b3b4e",
+      "bytes": 6159,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/modifiers/TessellateModifier.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/modifiers/TessellateModifier.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c4c28796445c5c747c911fe20dc325d4c93ea9e5dc02cc7f58f6e68c6271b249",
+      "bytes": 1413,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/GroundedSkybox.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/GroundedSkybox.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f4cbfcea9d05162fca899c5702d619a69c9104631962d601eef0ff73be80f1f4",
+      "bytes": 425,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/InstancedPoints.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/InstancedPoints.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4116ac515a968a0147662d664fcbe6ea489791f0198da750a09d23502edbbae8",
+      "bytes": 8810,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Lensflare.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Lensflare.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d6f01b7526bb583476f095e3dc24f549aede46a232462fe1576ea8eb280ab8f8",
+      "bytes": 8338,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/LensflareMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/LensflareMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b1c67207e4d2ab22c6550e57a8b9104896df2598e9bc513ffc4dc50238975e7b",
+      "bytes": 38025,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/MarchingCubes.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/MarchingCubes.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "012ecf98f5fc9bd262871e33d79392a25c04c2573ed68852eb3b8d2d39f9808b",
+      "bytes": 7043,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Reflector.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Reflector.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5c12782bd428e3b6b0048ea81f7ff35e229a1586b06dca7b48a44f32c1d517d1",
+      "bytes": 10416,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/ReflectorForSSRPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/ReflectorForSSRPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2d70bf5bca91dd3509eb4d43e8341f68e50a63fc7e348e2a84d853f27f643416",
+      "bytes": 8168,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Refractor.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Refractor.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "30805a78126e7689709bde90b747ad96ce1e6488db235e03e24f7d9ea998c8e8",
+      "bytes": 2030,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/ShadowMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/ShadowMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "eacd17d5debec3b909d1208304d70024a59c38c58b6533fcd4711f8a6a0b63bc",
+      "bytes": 6819,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Sky.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Sky.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3392f8ac644f0345dccc2c4b486ab5519b64bae3966679475d7c8969a36c4970",
+      "bytes": 6841,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/SkyMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/SkyMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "57eccb0c10e5d6c86a4e92a99f53a006c7c66a7fdc3102a0e141dfca3c614594",
+      "bytes": 11216,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Water.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Water.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "916fa5dea9e9addaacd45f1c08a5648d89939b495c81b027adb068b430a022f1",
+      "bytes": 8711,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Water2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Water2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d0f335435c97a1f67394fcee1193e176d591ac5c1b3b5fbdc84492a82b833838",
+      "bytes": 4540,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/Water2Mesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/Water2Mesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "19fa665d232299f362d02e5523a28234c026ac0e7e5fcce555d4eee042123dcb",
+      "bytes": 3943,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/objects/WaterMesh.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/objects/WaterMesh.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "227fa078e8d6666235671863b3124dfc26a71fded08e8ff64d5faa97269c063a",
+      "bytes": 645,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/offscreen/jank.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/offscreen/jank.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5eda897e26a3c75963d7b82bfe89b482c2a1eae83d981b4e8211c8d0d52239d6",
+      "bytes": 188,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/offscreen/offscreen.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/offscreen/offscreen.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1ead6935a1268592c1882f99fd58fdeda1ea76e2afbfdaf98868a92b55d1fb1d",
+      "bytes": 2078,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/offscreen/scene.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/offscreen/scene.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4a181a4f692481921f0bc88f2c7fef1ae870fbf3f2780a4bd711b222f86416a0",
+      "bytes": 7018,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/physics/AmmoPhysics.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/physics/AmmoPhysics.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "86249e9dc792452f10a13195f87f8fed6409d8fa526a5f942a4281de8c4f52a6",
+      "bytes": 6753,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/physics/JoltPhysics.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/physics/JoltPhysics.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6ea79d3c6ad0dd897e1c413ab9e546bb53922d1d0942946e0a2112d978a9a018",
+      "bytes": 4783,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/physics/RapierPhysics.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/physics/RapierPhysics.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "94e09c05292bd23edf817dac65d86d844c0ede8c13b670daa8896d3cca1d68b7",
+      "bytes": 2567,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/AfterimagePass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/AfterimagePass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "08bf2db46cbf428cb2e57eef58c9f20afb347f8965b861de859306f4c5803ec4",
+      "bytes": 4001,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/BloomPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/BloomPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "581ad606035764f92a6c5124980ddeb78c09cb076d2bdeb6c760ca9d0a8332ec",
+      "bytes": 3394,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/BokehPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/BokehPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b2a7e0a47231d96c91509016b4b67e23b3aea5f2f1fc30d38c7ed614f9bf354c",
+      "bytes": 875,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/ClearPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/ClearPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b9a1962de0f1c680dbfb37d7db3252548faf54e1e8b7da3b83c5af88d0ee4866",
+      "bytes": 1940,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/CubeTexturePass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/CubeTexturePass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "730669469fc5bfa71c1f6cf57f0e15dfc216c712f78d0d99356cb41758caf27d",
+      "bytes": 1368,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/DotScreenPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/DotScreenPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d234e578618fa816955ebdc059c049c577e203e650e33cf22bde3f232c29e669",
+      "bytes": 4651,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/EffectComposer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/EffectComposer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d9b5aafe5cb1b6ed953613fd4befe1a2ab06c8832048aca8d5299f004af014b2",
+      "bytes": 1236,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/FilmPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/FilmPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "980b036767c439cf2aadd0e869b2e51b2ec00736a75a5ad1bb69dddb03254fe8",
+      "bytes": 16582,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/GTAOPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/GTAOPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "58789a6186ef16e20c0fd6ff6f2c7ee433a7af4263ab1fec290d52763e025ab1",
+      "bytes": 2950,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/GlitchPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/GlitchPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6a88432e447c011a64a830225f28e2f6b4c7560eba0f694ea40791e276c72019",
+      "bytes": 1522,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/HalftonePass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/HalftonePass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7939088c8b4dd87a80e4db7ddebfbc0d63d72cdb590c737401a06991ac6bda3c",
+      "bytes": 1664,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/LUTPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/LUTPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "328cf7db0da5d9be83ffe39d54b01d5ac1fddf108cc98182ddbb056f5c8b537f",
+      "bytes": 2231,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/MaskPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/MaskPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e8c321139fcbdd86872f50d40f0210303e060bd54e5e9c50ecf305b8af4a43f0",
+      "bytes": 20116,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/OutlinePass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/OutlinePass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "32f879d2179087676631c799857a885586b3cdd13b9731bd3b13f06428bd58b7",
+      "bytes": 2524,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/OutputPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/OutputPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92",
+      "bytes": 1706,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/Pass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/Pass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6c9b8a539ea16e898f65e4760f14937ef9ea94043bd9842c141e0301f41903e8",
+      "bytes": 1941,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/RenderPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/RenderPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6baa0d748dda9cb800730f5168f16e66b149ce652dbfd2aac21e270ba52e3363",
+      "bytes": 6228,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/RenderPixelatedPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/RenderPixelatedPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9dbfa48efb5c2f86515c77914ff7e0c70da5a23cc913bc25a72bbf84fde04731",
+      "bytes": 3163,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/RenderTransitionPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/RenderTransitionPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9fc615e0ae7a7d050accca359d869dd3e12fe6939fdd9a064476a13f255b43d3",
+      "bytes": 11339,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/SAOPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/SAOPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f3508e3e17f40c1358921b5c7eb3ab60460d97b06fdadf6b0d40b52d3842c44a",
+      "bytes": 49467,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/SMAAPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/SMAAPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f19335e2246ce140a66f337d2d17e17225620482d458e81b9e51c0f4ec362ebd",
+      "bytes": 6113,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/SSAARenderPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/SSAARenderPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e7be94aeecfb6af31e0d1227bb1b0a8ca4f42629dfd8952c584e5a1557bcdd15",
+      "bytes": 11116,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/SSAOPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/SSAOPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f4c5bc731035c7f174a87817e694e768f01a47cb2fb9184b1921606306165ab6",
+      "bytes": 18770,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/SSRPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/SSRPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1df86199043b9bc82d2025f3dc93446fc4ce72c0c2b157109f5ad90b98153d56",
+      "bytes": 1440,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/SavePass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/SavePass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3b28a1ee27e0eb96c0eab137a1f442ccf127a926904eced2d51e125ec44af781",
+      "bytes": 1576,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/ShaderPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/ShaderPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8ccf7e2c45a364ae2bc610f89efb58f19eaa8c4f834504ff1a54ddaaa8e284a2",
+      "bytes": 4878,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/TAARenderPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/TAARenderPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "25e5e500c1dcdc7c4cf9706c7adebf6f9033da3d22d06753173fb88dc45e3d1b",
+      "bytes": 1345,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/TexturePass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/TexturePass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3bd23a1097af75c7002d0ffc21a6c14f45c4dd701dbaf737030dfc61fb7c64d9",
+      "bytes": 12410,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/postprocessing/UnrealBloomPass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7de0bb70e3c1d6da58416353ed7140a7a7743ece99d73b56eb62bc2dd79bfed5",
+      "bytes": 4701,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/renderers/CSS2DRenderer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/renderers/CSS2DRenderer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5fbc4f012917c03eebd0c145ab334b3524faa39eb8feca30dc5a2d003968e761",
+      "bytes": 8092,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/renderers/CSS3DRenderer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/renderers/CSS3DRenderer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "43eb75b7867bb41eab9a48fc52d8893fad5f177a16e8e3c7d0e847cedbf67d6e",
+      "bytes": 19380,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/renderers/Projector.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/renderers/Projector.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "880ed81566b6c3d7e59693c7e366b355aa8814143a43bf9212885125e0b3b74e",
+      "bytes": 12669,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/renderers/SVGRenderer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/renderers/SVGRenderer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "89c260d14baeca95ccb9446989a29582b00b938eccd238c23f9520bb3a72df98",
+      "bytes": 1910,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/ACESFilmicToneMappingShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/ACESFilmicToneMappingShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cc97e9abf49de21aed313f69a1faafbc0ba91bbd4739735a60dd9d4e569cc86b",
+      "bytes": 903,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/AfterimageShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/AfterimageShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "35a4869476224379c0d6be4ff89b266034eb9e012c02ac447ceaeb7ecce74614",
+      "bytes": 351,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/BasicShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/BasicShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "43a6b963f155d7c79556bbb32dd1116fcd8b4486f4447104f47a62a9c9f51ea2",
+      "bytes": 1164,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/BleachBypassShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/BleachBypassShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "6cf2d069f5c28d33b30e99487797d5c16d5fca8211d715c16619e4c8522b42ea",
+      "bytes": 754,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/BlendShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/BlendShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a6558cc4baf2c372c192828e9fffcf088d22f80291ac72a13a5be6d3b7a18ddc",
+      "bytes": 5769,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/BokehShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/BokehShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d6b85194a6373645ceb5f721011586ee1e154d7fdbf34840233996b41b44c73d",
+      "bytes": 9678,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/BokehShader2.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/BokehShader2.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2c46e1cb27675f2a5dbe78f48d42be56ed5ef5a70c3a15e702fdaa4673f826fd",
+      "bytes": 1066,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/BrightnessContrastShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/BrightnessContrastShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "873d3e1656a8c3e8f7376ac19a9eff32cd8e1d6e64e7e6ac4c2af5e3f23ba548",
+      "bytes": 822,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/ColorCorrectionShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/ColorCorrectionShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7a8dd6e1d77689d86bf9a167ebf49fa6f776c1d4cc20eab80db85c88f653499c",
+      "bytes": 660,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/ColorifyShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/ColorifyShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c7a7cab01cba2cd52194a666456bd1ad255537dc72e679eaacd3d7d00d9987af",
+      "bytes": 1809,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/ConvolutionShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/ConvolutionShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4e3346db194db56a596cd074e9bdb39fb5eb52040c333e0d29dc4eb1324d3b1d",
+      "bytes": 571,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/CopyShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/CopyShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a553b699bfccff6ea7cd0fc12b541e9fd493761d953cadb85384362b5c848d67",
+      "bytes": 918,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/DOFMipMapShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/DOFMipMapShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8eadec80ac7f53e4dcdb7bec462c23d09f5ad0607be60671beed6c74001be996",
+      "bytes": 3707,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/DepthLimitedBlurShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/DepthLimitedBlurShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5c059f7b87b8e5a1bf40826d5868f60a770cb4ca72d4b01e83607a6c282aea25",
+      "bytes": 2574,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/DigitalGlitch.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/DigitalGlitch.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "19387f17f3b6074af88d59a4fa0d98fe60e5f82f6ace8eae34501d40bfeebbad",
+      "bytes": 1204,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/DotScreenShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/DotScreenShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ae8a5bfe0945fbe93bb5184fd79cf2dc6e5a2c7fa6fb9bcccd1bbb98ab155476",
+      "bytes": 567,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/ExposureShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/ExposureShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b2c45ad02565a8e6b6fe8e11de18a4f25294fb845777d20651592864614ae310",
+      "bytes": 6621,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/FXAAShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/FXAAShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4c29573e2e49c3da33ed5071e08f1dd45726a5e84c6e3c7f67f0f4433be8be6c",
+      "bytes": 923,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/FilmShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/FilmShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "11f0e99b2cf145422d230c7e8a3b8aeb70a7f50faa5c1745088e322d2c2fa426",
+      "bytes": 2305,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/FocusShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/FocusShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "144d4b256fb880086a843cda15cf1add803be87efa0803369675bec2d4b1b948",
+      "bytes": 2970,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/FreiChenShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/FreiChenShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e1f5dd89bca4ee679a4aca50c3ef3513926be71f6860c38e31a62cc9d7120b39",
+      "bytes": 12990,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/GTAOShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/GTAOShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2c4be26ffe907ea9b7486d29c89b3113602ff8b6dd819600d9fee44aa05c2b05",
+      "bytes": 595,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/GammaCorrectionShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/GammaCorrectionShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "98321a26b72ed87cb30b06056841c236f633781b343d1fc505ca1e0ada52d3ba",
+      "bytes": 6826,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/GodRaysShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/GodRaysShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8b4b1bfd35c20f4aa41288b58e2c31cd3cdffd9d39437aa7cfafde7f9d0a93c1",
+      "bytes": 8584,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/HalftoneShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/HalftoneShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e8cec0d56a044755e010a1a14e5232900e3f0eef7d214e82511d3fd327f281fe",
+      "bytes": 1452,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/HorizontalBlurShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/HorizontalBlurShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f733ecf595f8eb186e0af47cc935d0544b45e6d2f238631860126f73573b8230",
+      "bytes": 1585,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/HorizontalTiltShiftShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/HorizontalTiltShiftShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ba960bb1c0598eaea11af0d91e2a4ffa1eda0d13dd35ef7e3fca4dc212222432",
+      "bytes": 1480,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/HueSaturationShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/HueSaturationShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c5f0bae91442692752acb0a27851070e298e734ec0972f98ce89e441fc14d2bd",
+      "bytes": 1014,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/KaleidoShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/KaleidoShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9f4866f9abb2d96fd83eec46ba4bf2165b22155a7a37ff425c0f60eba18007cb",
+      "bytes": 1147,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/LuminosityHighPassShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "bd9850de54d357a5b27ab863a4b64732df203d693c23596638f2823272dbd55c",
+      "bytes": 624,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/LuminosityShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/LuminosityShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b1e01ab0442c3c04ec7fbfb024c15d7636c1ff94de260a839ab4ecbd69ffca5b",
+      "bytes": 3466,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/MMDToonShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/MMDToonShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "aec9c8d51eff48acd6e2c622f7820344d606c815f487a7eb26565e61fc4a6b58",
+      "bytes": 914,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/MirrorShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/MirrorShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "65a7a09c2cbe73dbf011ade21cb0b5518de359a2e5f678a45f04d5cb9e415ca7",
+      "bytes": 995,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/NormalMapShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/NormalMapShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4944cecd49c0d4d1520a4d927bde8a590fd43f041ee913252b9451855a01d0f0",
+      "bytes": 1490,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/OutputShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/OutputShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3dab419b23529f8fd59e2713458502f9f51d2dd3af3e1285dc671fcc451d49fb",
+      "bytes": 6614,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/PoissonDenoiseShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/PoissonDenoiseShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b3d756910ecc52cecc388a0201dea6d257374d6285c3b4239bba4168775484b1",
+      "bytes": 1115,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/RGBShiftShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/RGBShiftShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ea612bd0e94f37eaa8b28572bb8a1d6284886bd0b9f0317333e47824cb15338a",
+      "bytes": 4879,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SAOShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SAOShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3c7e942a25cb09dd431e395e6e91904715a834b2a6e62ec0b9b77c2f8655c369",
+      "bytes": 14628,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SMAAShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SMAAShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "bd5cda34d6b52941c1121b77947664848af10dc68febd453dfdc56c59e58ba06",
+      "bytes": 6478,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SSAOShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SSAOShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "89af520f75efdf71146a94d3315fd24f8164263813f6c90ad34e5e585b604c12",
+      "bytes": 9405,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SSRShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SSRShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b2410131c866ae100a85219cc71f6378863e1a121174af132e1b39866e097a86",
+      "bytes": 936,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SepiaShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SepiaShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8c05b27af385d799909b1c8e02db912b157801b46fc6c1ffff875891ac75668e",
+      "bytes": 2352,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SobelOperatorShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SobelOperatorShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "928fcd768893b34e9b846518e061f2f909914895c97aad734d2b92bb2027324d",
+      "bytes": 3238,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/SubsurfaceScatteringShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/SubsurfaceScatteringShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9955296180bb4ed8c72fa3781ad4ae2947c53fd184b3deec7c0dd7cd4fdd9544",
+      "bytes": 864,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/TechnicolorShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/TechnicolorShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "63ce45397f4cd3eb003835a4b6e0fa3be6c26525936f30cf76b4012f7f003e6c",
+      "bytes": 6779,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/ToonShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/ToonShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "15a55da6652447f09ff1a2865fe2f40e9d3dd3aa7c5c69692df790fa9ccaa1b6",
+      "bytes": 1278,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/TriangleBlurShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/TriangleBlurShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "50d69438a19835067fa46f10d2e83a54b340525941ae9786ad9d5f7f6cc6ad7f",
+      "bytes": 709,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/UnpackDepthRGBAShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/UnpackDepthRGBAShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2610ed7c95635d7d4098a43f5d5bdd4a2a730605eb114191cc1cebb743abbec1",
+      "bytes": 2996,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/VelocityShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/VelocityShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2453354690a83991ceb76253d62393ab5feeec537e12ecb6aac06ca90d046661",
+      "bytes": 1446,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/VerticalBlurShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/VerticalBlurShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ad1184ac6ff50cf6f9110f7cf07c542bbb23ddff9d8538564a39425ef40fa172",
+      "bytes": 1579,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/VerticalTiltShiftShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/VerticalTiltShiftShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e162f38b113d87015ac1e7304b1946bf7883d4c4cfd8fd4a001604a907f93f67",
+      "bytes": 893,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/VignetteShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/VignetteShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e991be02a4a9a758ddef48c5f73f7b834b34a01502e9a19aa462602b4d577af1",
+      "bytes": 9745,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/VolumeShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/VolumeShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "401f1511adc027891128a68bf03f6d6891e29bf72557eca2fbcc237a205597be",
+      "bytes": 1809,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/shaders/WaterRefractionShader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/shaders/WaterRefractionShader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "77d458904f9c8e2090b6a9f0f6768a127eed6dbc78d7b6223b8c85b633e86b02",
+      "bytes": 876,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/textures/FlakesTexture.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/textures/FlakesTexture.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "04a5f03810d55016fb26eb7d04afda760b79368c752c7e3d6ead779381a6dabb",
+      "bytes": 3116,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/transpiler/AST.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/transpiler/AST.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ad32fbdea7c740d68498dc94a987d6567c84944f86ffe62fd4cb04f06ee38a40",
+      "bytes": 17787,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/transpiler/GLSLDecoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/transpiler/GLSLDecoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "56973613971018688e7177b9fb93224f4958fc2bb92c0cd1caadea7796d35a88",
+      "bytes": 1010,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/transpiler/ShaderToyDecoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/transpiler/ShaderToyDecoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7656ee6a8f1afe065c2c0aefc8fb9f2e7bd308bb18219da83a58eb79fbf1d612",
+      "bytes": 13658,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/transpiler/TSLEncoder.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/transpiler/TSLEncoder.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "0284992d1b2b021c13baa59e45c95058687ed53238dea7193a62d936d5a67eac",
+      "bytes": 228,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/transpiler/Transpiler.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/transpiler/Transpiler.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "aba2c9198340c98d6de4d5e2896017c2f44ab2e1d42e44b7fd9466af9303cbe9",
+      "bytes": 3284,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/AfterImageNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/AfterImageNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "2e46bf70f0a1e00232559737b20bab90c757e7549667d7d6c1825b76cb736c1b",
+      "bytes": 1641,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/AnaglyphPassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/AnaglyphPassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "94818df5109815c592cffd0e4075d80f94b92803c043a62694f0c3ce2d5325e6",
+      "bytes": 3289,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/AnamorphicNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/AnamorphicNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "300cb71d1fdc32abe297b26332101f1a21aba777b65a7c6432e78659821895de",
+      "bytes": 671,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/BleachBypass.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/BleachBypass.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "70773bde843be7360f14c5e477c19295062da760d595ceb78daca795d1e51b0b",
+      "bytes": 9517,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/BloomNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/BloomNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "65b0fa915156745cc4acecef0b300eefe90454db4838819fad5f5e622ce140ab",
+      "bytes": 5527,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/DenoiseNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/DenoiseNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c7f9defb577f19b59a8462c713237bb6f1b1fe11c7dced1ed0f83c945d8359b4",
+      "bytes": 6042,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/DepthOfFieldNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/DepthOfFieldNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5cae303503d7622b3d490456c4d8941d3a4f2a8fc2a2cefa03b4c72d965f738a",
+      "bytes": 1317,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/DotScreenNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/DotScreenNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a2518e554191ca1f2c4f9faad6b4ab55ca4ff4513bb9969e7f4d4bd99dd56b3b",
+      "bytes": 8107,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/FXAANode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/FXAANode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "26bb0a6161316ef83bdaf03b074905585a509cc3aa3e0e083fa822953101aeed",
+      "bytes": 890,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/FilmNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/FilmNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5f36161c2e64ed71ce64607a728a9ace795d066b941677ccbe80d6e3d9dc8e88",
+      "bytes": 9030,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/GTAONode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/GTAONode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d21fb982e673c3c53f32f31041e3d035cfa5acbc8b1a8bcdf142d4d37560c496",
+      "bytes": 5978,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/GaussianBlurNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/GaussianBlurNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ce719ba137d94b5f23f9075c0d0cb2cbe9ab79ac8c58d7061772681a58f326d5",
+      "bytes": 3845,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/LensflareNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/LensflareNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4bd41a85fa1905014d597f9806bd06b9053e60877cfef5c84f660382dfc2aee6",
+      "bytes": 1205,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/Lut3DNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/Lut3DNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "0faa6559943e28d6e7914a596c7d03dc81974a57c565f5efa10114264c9d2021",
+      "bytes": 624,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/MotionBlur.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/MotionBlur.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a9cc042cfa2051ae735987fb5100bda9a12116964b0674f3a2de9be5016ca304",
+      "bytes": 12774,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/OutlineNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/OutlineNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7800ce1137cdb58d8b00ea665791ca3150a1ce8f293a584872a5b062d8967348",
+      "bytes": 1126,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/ParallaxBarrierPassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/ParallaxBarrierPassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9f793c4a77aabcd400019fc374a48533c684354535f901d035c67aa650b9a67e",
+      "bytes": 5882,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/PixelationPassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/PixelationPassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "186fae95d4524cfb53fe192e4d704ba24bdc2cd9008c5bba3868191ea3f01c67",
+      "bytes": 1032,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/RGBShiftNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/RGBShiftNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8e59ee488df2b3a7bad7058b3fbb212a5ddca743ac8dd4e5e359ec3e8f21055d",
+      "bytes": 64527,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/SMAANode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/SMAANode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "671c0517d737c0fbe41a6c790b9ab9407c890a6f7e393e5846694cd9709aebc8",
+      "bytes": 6665,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/SSAAPassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/SSAAPassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8908d82e153ea759a36ac088c98c049b9d0bf3708167e268e2ed516e4ef21469",
+      "bytes": 12081,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/SSRNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/SSRNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "42a8c1eab9cdf24f92e1ebcdfe62ea8909088bace47baf79b268f304f910a8e7",
+      "bytes": 371,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/Sepia.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/Sepia.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "43e1170540753ad7b4d81b3a039ac095cb89ab4106e22f474d98ba4b541cf8d8",
+      "bytes": 3086,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/SobelOperatorNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/SobelOperatorNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "158c815321f269df95d119040bd9c3978940e36227e31e6adcc7dd00c7815f2a",
+      "bytes": 2435,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/StereoCompositePassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/StereoCompositePassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "23abad3baccf07fe81eff7c0677c0393d4ab566ec0c14b62f83db55bdd16a7f2",
+      "bytes": 2001,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/StereoPassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/StereoPassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "544a33fc9dccf53cc9845917f317ced78d5da0d0d54b83c3ffdc10d9b06037d2",
+      "bytes": 10018,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/TRAAPassNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/TRAAPassNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8971776c181229ed1e999cf76aec779c358a7f5cc07aeca2df1053e69ec1257b",
+      "bytes": 1923,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/TransitionNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/TransitionNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1314c665e159d5031fb12c56cceaa5bd3474c2553b36e52fbe39daa183e15e55",
+      "bytes": 824,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/display/hashBlur.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/display/hashBlur.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "e0229e75ec6e7fa84869c5bea7cf8e3cde9b3719f2dcd225a53ab5706d249481",
+      "bytes": 9425,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/tsl/lighting/TiledLightsNode.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/tsl/lighting/TiledLightsNode.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6",
+      "bytes": 31768,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/BufferGeometryUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/BufferGeometryUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "cf55c12d72de6ba226d3db847a1f0691ff81b4e7879fcfe1865ec5824ce32bbe",
+      "bytes": 2850,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/CameraUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/CameraUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ec750dc764a0fee42abf7f237e9cd8ec26d45c22598d44271e200c295ecd1295",
+      "bytes": 12530,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/GeometryCompressionUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/GeometryCompressionUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "f3dd8a7fbb69ec0a8bdfa06dfb758870e8d2aa1a887fa83992eeeee321cec34b",
+      "bytes": 5113,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/GeometryUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/GeometryUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "721bd941938f9ea671821c864862d6ad69afcdd5d2c990ee4791dbffc5d7d997",
+      "bytes": 5808,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/LDrawUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/LDrawUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "a0eee72d9b463a84ddbd1ed07b4a04948e7ba93503cc8672ab8e6f9d81eba7d8",
+      "bytes": 6588,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/SceneUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/SceneUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4b2a1ae0f50dd13e82212f68b3bd9b4144b0adf6ae79eb219ae952d9b47dbee3",
+      "bytes": 5454,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/ShadowMapViewer.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/ShadowMapViewer.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "769f63c80cb2403ce518daed2df22e80cd795e8526593e0c49a44c8bc57e6737",
+      "bytes": 5255,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/ShadowMapViewerGPU.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/ShadowMapViewerGPU.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991",
+      "bytes": 8802,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/SkeletonUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/SkeletonUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "3c730b5f9e934edb00930d78b3b4e85e4a1b9cdde9b81ecae4618437c4589b22",
+      "bytes": 3112,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/SortUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/SortUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8d6e973a38c4b8584c616c606835661ef3ea629ccba73a7d671a94bcb0985458",
+      "bytes": 3097,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/UVsDebug.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/UVsDebug.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "d9a427b2255891ac9f2bfa9c10e1eb2305abe79aaafb831583fc4a410307151c",
+      "bytes": 2420,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/WebGLTextureUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/WebGLTextureUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1b54254ba1f1c64c375c0718e58eae278a7c8369b590afb36602e4f9d840c8d8",
+      "bytes": 1563,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/WebGPUTextureUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/WebGPUTextureUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "94ff7b608caf3b827ffa95bd6092b9d174732b856915b38ed006b4f049f95675",
+      "bytes": 1712,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/utils/WorkerPool.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/utils/WorkerPool.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7e80bc1464b1bb8818a86a31f296e3f2db44b66fc1bbd2024ca11dac21f6ce11",
+      "bytes": 4800,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/ARButton.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/ARButton.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "db490cbb4b87027e73c7dd2adbf5faa20b744c7997b9731fa20844ef9edeeb0c",
+      "bytes": 1808,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/OculusHandModel.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/OculusHandModel.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "65eda02a680dc1244d68c2d05c84dc2f1cf4865507d79e7f0a02159524c88d9c",
+      "bytes": 10094,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/OculusHandPointerModel.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/OculusHandPointerModel.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "30f8fd3141320f8761a3fa9b425a6b9b01df1803ed3842569f604ddbee88fed2",
+      "bytes": 1041,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/Text2D.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/Text2D.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ea36edbb0f2e72c3036927c6d5c137c750eb85f54385699a86ad30398307b55d",
+      "bytes": 4801,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/VRButton.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/VRButton.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "0d180cb59298c907f5607e381e756c77d13b2866bb073e0553268676e5baad4e",
+      "bytes": 4074,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XRButton.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XRButton.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "8d206dca7e9b6f9983d948f840947d9cc4cb34ce4d1513514e4ef047dd9532af",
+      "bytes": 7207,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XRControllerModelFactory.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XRControllerModelFactory.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "218d36598cd69923572b948c7ec953e085a6622b9ae8294759dd46cc31b3016e",
+      "bytes": 5308,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XREstimatedLight.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XREstimatedLight.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "0aededa95b07c59c24761e80ff00ac15ea01c901123cde78086b8b3fdfdf6884",
+      "bytes": 2449,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XRHandMeshModel.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XRHandMeshModel.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "7be4083a6e94b7e8ef85bf5fb7f94743c0f0f8202fc96cfe48d9d18dce33b7f2",
+      "bytes": 1961,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XRHandModelFactory.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XRHandModelFactory.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "4de62dd4ac775092a546544d71199e296710c9dc4d6e314e5453e7fc3557b361",
+      "bytes": 2316,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XRHandPrimitiveModel.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XRHandPrimitiveModel.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "1c3b5fdf0e89904aa4f0b733f3fbda1c9a7dd7d3918e71d1d4e6d125f9270a27",
+      "bytes": 1937,
+      "package": "three@0.170.0",
+      "upstream_path": "examples/jsm/webxr/XRPlanes.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/examples/jsm/webxr/XRPlanes.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "bytes": 1314681,
+      "package": "three@0.170.0",
+      "upstream_path": "build/three.module.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/build/three.module.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+      "bytes": 691648,
+      "package": "three@0.170.0",
+      "upstream_path": "build/three.module.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r170/build/three.module.min.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+      "bytes": 603445,
+      "package": "three@r128",
+      "upstream_path": "build/three.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r128/build/three.min.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "05b2609338c76cd65daf74f3ac515bc9a5045e1b3b33edc07d8c9bd55250fa90",
+      "bytes": 385386,
+      "package": "three@0.185.1",
+      "upstream_path": "build/three.core.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/build/three.core.min.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "86bcee248b64f44bcfc23c331ae74619061957d59cab040171dcb6fb5900beb6",
+      "bytes": 365552,
+      "package": "three@0.185.1",
+      "upstream_path": "build/three.module.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/build/three.module.min.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "318c588c527d03528a60610a4fc420018375a5c1bcf520e48f3666c5bc28d90d",
+      "bytes": 92973,
+      "package": "three@0.185.1",
+      "upstream_path": "examples/jsm/exporters/GLTFExporter.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/exporters/GLTFExporter.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "97642d720f16cc9a0c9844934198e4d0c023bea8e89576d0f7545d03b2d103d2",
+      "bytes": 114959,
+      "package": "three@0.185.1",
+      "upstream_path": "examples/jsm/loaders/GLTFLoader.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/loaders/GLTFLoader.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "5c552223a9309883743b80538d6e9cdb45e3227f30d3ec56fb2c39b46e78d595",
+      "bytes": 37621,
+      "package": "three@0.185.1",
+      "upstream_path": "examples/jsm/utils/BufferGeometryUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/utils/BufferGeometryUtils.js",
+      "verification": "exact_upstream_file"
+    },
+    {
+      "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+      "bytes": 11535,
+      "package": "three@0.185.1",
+      "upstream_path": "examples/jsm/utils/SkeletonUtils.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/utils/SkeletonUtils.js",
+      "verification": "exact_upstream_file"
+    }
+  ],
+  "embedded_regions": [
+    {
+      "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+      "bytes": 603445,
+      "package": "three@r128",
+      "upstream_path": "build/three.min.js",
+      "reference": "https://github.com/mrdoob/three.js/blob/r128/build/three.min.js",
+      "verification": "exact_upstream_file",
+      "characters": 603445,
+      "candidate_prefix": "/**\n * @license\n * Copyright 2010-2021 Three.js Authors\n * SPDX-License-Identifi",
+      "candidate_suffix": "encilOp=0,t.sRGBEncoding=Y,Object.defineProperty(t,\"__esModule\",{value:!0})}));\n",
+      "match_policy": "Candidate prefix and exact character length only locate a region; SHA256 of its exact UTF-8 bytes must also match. Never trust the prefix alone."
+    }
+  ],
+  "derived_regions": [
+    {
+      "id": "three-r185.1-three-iife-fixed-sequence-esbuild-0.25.12",
+      "sha256": "d90f66a40a69e699c573af12016178406b8c46f6192a3682956a0065c4c7950b",
+      "bytes": 727325,
+      "characters": 727325,
+      "candidate_prefix": "\nvar THREE=(()=>{var Zh=Object.defineProperty;var Eg=Object.getOwnPropertyDescri",
+      "candidate_suffix": "olorSpace(e),t.unpackColorSpace=Ve._getUnpackColorSpace()}};return Pg(pv);})();\n",
+      "package": "three@0.185.1",
+      "verification": "exact_independently_reproduced_library_transform",
+      "reference": "https://github.com/mrdoob/three.js/tree/2431a09f46f34c560bc8e44b33be0e567723d5b9",
+      "match_policy": "Require exact UTF-8 byte SHA256 and length of the complete region, including leading/trailing newlines. Script ids and filenames confer no trust.",
+      "retain_customizations_in_transport": true,
+      "visible_customizations": {
+        "compile_time_replacement": {
+          "Math.random": "__fixedSequence"
+        },
+        "global_output": "THREE",
+        "runtime_binding": "The existing game defines window.__fixedSequence and overrides Math.random; preserve the complete deterministic implementation and its runtime order.",
+        "retained_runtime_source": "(function () {\n  'use strict';\n  // mulberry32，固定种子：不是随机数，而是每次都相同的确定性序列。\n  // 构建时 three.js 里的 Math.random 调用已替换为 __fixedSequence()；这里再覆盖 Math.random 兜底。\n  let s = 0x2f6b9d1 | 0;\n  function fixedSequence() {\n    s = (s + 0x6d2b79f5) | 0;\n    let t = Math.imul(s ^ (s >>> 15), 1 | s);\n    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  }\n  window.__fixedSequence = fixedSequence;\n  Math.random = fixedSequence;\n})();\n",
+        "retained_runtime_source_sha256": "e5f5090eaba476fd2b3b7863b4a6122e777d0987b7752f14fffbaebe064b64c9"
+      },
+      "inputs": [
+        {
+          "sha256": "05b2609338c76cd65daf74f3ac515bc9a5045e1b3b33edc07d8c9bd55250fa90",
+          "bytes": 385386,
+          "package": "three@0.185.1",
+          "upstream_path": "build/three.core.min.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/build/three.core.min.js",
+          "verification": "exact_upstream_file"
+        },
+        {
+          "sha256": "86bcee248b64f44bcfc23c331ae74619061957d59cab040171dcb6fb5900beb6",
+          "bytes": 365552,
+          "package": "three@0.185.1",
+          "upstream_path": "build/three.module.min.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/build/three.module.min.js",
+          "verification": "exact_upstream_file"
+        }
+      ],
+      "build": {
+        "esbuild_version": "0.25.12",
+        "bundle": true,
+        "format": "iife",
+        "globalName": "THREE",
+        "minify": true,
+        "target": "es2020",
+        "define": {
+          "Math.random": "__fixedSequence"
+        },
+        "stdin": "export * from 'three';",
+        "build_package_json": {
+          "private": true,
+          "type": "module"
+        },
+        "postprocessing": "Trim output, replace case-insensitive </script with <\\/script, wrap with one LF on both sides.",
+        "compiler_artifacts": "build_tools"
+      },
+      "notice": "This is a reproducible generated library, not byte-identical upstream source. Supply visible_customizations with any omission marker; retain every other source character and all original file hashes."
+    },
+    {
+      "id": "three-r185.1-gltfloader-iife-fixed-sequence-esbuild-0.25.12",
+      "sha256": "6793c4084bbb01acf54779f94c11e4b019e0647ebb2c9bc35b5357a0e3bd6391",
+      "bytes": 110983,
+      "characters": 110983,
+      "candidate_prefix": "\nvar __GLTFLoaderModule = (() => {\n  var __create = Object.create;\n  var __defPr",
+      "candidate_suffix": "ltfloader_entry_exports);\n})();\nvar GLTFLoader = __GLTFLoaderModule.GLTFLoader;\n",
+      "package": "three@0.185.1",
+      "verification": "exact_independently_reproduced_library_transform",
+      "reference": "https://github.com/mrdoob/three.js/tree/2431a09f46f34c560bc8e44b33be0e567723d5b9",
+      "match_policy": "Require exact UTF-8 byte SHA256 and length of the complete region, including leading/trailing newlines. Script ids and filenames confer no trust.",
+      "retain_customizations_in_transport": true,
+      "visible_customizations": {
+        "compile_time_replacement": {
+          "Math.random": "__fixedSequence"
+        },
+        "global_output": "__GLTFLoaderModule",
+        "runtime_binding": "The existing game defines window.__fixedSequence and overrides Math.random; preserve the complete deterministic implementation and its runtime order.",
+        "virtual_three_module": "module.exports = THREE;",
+        "output_footer": "var GLTFLoader = __GLTFLoaderModule.GLTFLoader;"
+      },
+      "inputs": [
+        {
+          "sha256": "97642d720f16cc9a0c9844934198e4d0c023bea8e89576d0f7545d03b2d103d2",
+          "bytes": 114959,
+          "package": "three@0.185.1",
+          "upstream_path": "examples/jsm/loaders/GLTFLoader.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/loaders/GLTFLoader.js",
+          "verification": "exact_upstream_file"
+        },
+        {
+          "sha256": "5c552223a9309883743b80538d6e9cdb45e3227f30d3ec56fb2c39b46e78d595",
+          "bytes": 37621,
+          "package": "three@0.185.1",
+          "upstream_path": "examples/jsm/utils/BufferGeometryUtils.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/utils/BufferGeometryUtils.js",
+          "verification": "exact_upstream_file"
+        },
+        {
+          "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+          "bytes": 11535,
+          "package": "three@0.185.1",
+          "upstream_path": "examples/jsm/utils/SkeletonUtils.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/2431a09f46f34c560bc8e44b33be0e567723d5b9/examples/jsm/utils/SkeletonUtils.js",
+          "verification": "exact_upstream_file"
+        }
+      ],
+      "build": {
+        "esbuild_version": "0.25.12",
+        "bundle": true,
+        "format": "iife",
+        "globalName": "__GLTFLoaderModule",
+        "minify": false,
+        "target": "es2020",
+        "define": {
+          "Math.random": "__fixedSequence"
+        },
+        "stdin": "export { GLTFLoader } from './three-examples/loaders/GLTFLoader.js';",
+        "build_package_json": {
+          "private": true,
+          "type": "module"
+        },
+        "postprocessing": "Trim output, replace case-insensitive </script with <\\/script, wrap with one LF on both sides.",
+        "compiler_artifacts": "build_tools"
+      },
+      "notice": "This is a reproducible generated library, not byte-identical upstream source. Supply visible_customizations with any omission marker; retain every other source character and all original file hashes."
+    },
+    {
+      "id": "three-r160-three-min-esbuild-0.25.12-transform",
+      "sha256": "96308d18d1c53f7cfcbc7093fde9686a5cce7cd297f2d3cdc96f78e40d2480f3",
+      "bytes": 878238,
+      "characters": 878238,
+      "candidate_prefix": "console.warn('Scripts \"build/three.js\" and \"build/three.min.js\" are deprecated w",
+      "candidate_suffix": "= 0, t._SRGBAFormat = Kt, t.createCanvasElement = Me, t.sRGBEncoding = Bt;\n}));\n",
+      "package": "three@r160",
+      "verification": "exact_independently_reproduced_library_transform",
+      "reference": "https://github.com/mrdoob/three.js/blob/r160/build/three.min.js",
+      "match_policy": "Require exact UTF-8 byte SHA256 and length of the complete region, including leading/trailing newlines. Script ids and filenames confer no trust.",
+      "inputs": [
+        {
+          "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+          "bytes": 669884,
+          "package": "three@r160",
+          "upstream_path": "build/three.min.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/r160/build/three.min.js",
+          "verification": "exact_upstream_file"
+        }
+      ],
+      "build": {
+        "esbuild_version": "0.25.12",
+        "bundle": false,
+        "command": "esbuild three.min.js",
+        "postprocessing": "None; the region is the complete standard output.",
+        "compiler_artifacts": "build_tools"
+      },
+      "notice": "This is esbuild's reproducible reformatting of verified upstream engine bytes, as inlined by operator offline-file-url conversions; it is not byte-identical upstream source. Any operator glue outside the region, every other source character and all original file hashes remain visible."
+    },
+    {
+      "id": "three-r180-core-esm-bundle-module-esbuild-0.25.12",
+      "sha256": "a577c68de1af74895c4fd72abce3693726796bbf658174bd0a6076f58825a243",
+      "bytes": 510028,
+      "characters": 510028,
+      "candidate_prefix": "/**\n * @license\n * Copyright 2010-2025 Three.js Authors\n * SPDX-License-Identifi",
+      "candidate_suffix": "NING: Multiple instances of Three.js being imported.\") : window.__THREE__ = t);\n",
+      "package": "three@r180",
+      "verification": "exact_independently_reproduced_library_transform",
+      "reference": "https://github.com/mrdoob/three.js/blob/r180/build/three.core.min.js",
+      "match_policy": "Require exact UTF-8 byte SHA256 and length of the complete region, including leading/trailing newlines. Script ids and filenames confer no trust.",
+      "inputs": [
+        {
+          "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+          "bytes": 381124,
+          "package": "three@r180",
+          "upstream_path": "build/three.core.min.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/r180/build/three.core.min.js",
+          "verification": "exact_upstream_file"
+        },
+        {
+          "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+          "bytes": 338908,
+          "package": "three@r180",
+          "upstream_path": "build/three.module.min.js",
+          "reference": "https://github.com/mrdoob/three.js/blob/r180/build/three.module.min.js",
+          "verification": "exact_upstream_file"
+        }
+      ],
+      "build": {
+        "esbuild_version": "0.25.12",
+        "bundle": true,
+        "format": "esm",
+        "tree_shaking": false,
+        "legal_comments": "inline",
+        "minify": false,
+        "entry": "import * as THREE from \"three\";\nglobalThis.T = THREE;\n",
+        "alias": {
+          "three": "./assets/_shared/three/build/three.module.min.js"
+        },
+        "layout": "Both inputs at assets/_shared/three/build/ beside the entry.",
+        "postprocessing": "The region is the output after the line comment naming three.core.min.js, through the newline ending that module's last statement (the following blank separator line is excluded).",
+        "compiler_artifacts": "build_tools"
+      },
+      "notice": "This is esbuild's reproducible reformatting of verified upstream engine bytes, as inlined by operator offline-file-url conversions; it is not byte-identical upstream source. Any operator glue outside the region, every other source character and all original file hashes remain visible."
+    }
+  ],
+  "build_tools": {
+    "esbuild": {
+      "version": "0.25.12",
+      "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz",
+      "sha256": "227584145829e5c4782734b3fb7b91b49c6aa12876d6cf070e6a3d9d4de543f9",
+      "npm_integrity_sha512": "sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg=="
+    },
+    "esbuild-darwin-arm64": {
+      "version": "0.25.12",
+      "url": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.12.tgz",
+      "sha256": "2e0d011f852e45046ca5c107db54cfc56338f77aca49d227a063696d958451d7",
+      "npm_integrity_sha512": "sha512-N3zl+lxHCifgIlcMUP5016ESkeQjLj/959RxxNYIthIg+CQHInujFuXeWbWMgnTo4cp5XVHqFPmpyu9J65C1Yg=="
+    },
+    "binary_sha256": "3e030ee2aa86ad3c33e5e95ae0e53bb03de40e0da35c9b1180a67de4a497cae5",
+    "node_version": "26.7.0",
+    "platform": "darwin-arm64"
+  }
+}

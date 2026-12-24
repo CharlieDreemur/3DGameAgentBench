@@ -1,0 +1,67 @@
+{
+  "schema_version": "rubric-decomposition/v1",
+  "task_key": "T001",
+  "group": "example",
+  "title": "Cube counter",
+  "models": ["demo"],
+  "rounds": [
+    {
+      "round": 1,
+      "prompt_path": "round1_prompt.md",
+      "rubric_path": "score.md",
+      "parents": [
+        {
+          "parent_id": "C1#1",
+          "source_point_id": "C1#1",
+          "parent_name": "Score",
+          "parent_text": "Each press of the Space key should add one point.",
+          "origin": "public",
+          "weight": 1.0,
+          "atoms": [
+            {
+              "atom_id": "T001.cp1.C1#1.a01",
+              "parent_id": "C1#1",
+              "text": "Each press of the Space key should add one point.",
+              "when": "The initial score is zero.",
+              "do": "Press and release Space once.",
+              "check": "Read the displayed score after the keypress.",
+              "expect": "The score is one.",
+              "evidence": ["image"],
+              "tolerance": "Exact integer value."
+            }
+          ]
+        }
+      ],
+      "hidden_parents": []
+    },
+    {
+      "round": 2,
+      "prompt_path": "round2_prompt.md",
+      "rubric_path": "reset.md",
+      "parents": [
+        {
+          "parent_id": "C2#1",
+          "source_point_id": "C2#1",
+          "parent_name": "Reset",
+          "parent_text": "The Reset button restores the score to zero.",
+          "origin": "public",
+          "weight": 1.0,
+          "atoms": [
+            {
+              "atom_id": "T001.cp2.C2#1.a01",
+              "parent_id": "C2#1",
+              "text": "The Reset button restores the score to zero.",
+              "when": "Press Space to establish a positive score.",
+              "do": "Click the Reset button.",
+              "check": "Compare the visible score before and after the click.",
+              "expect": "The displayed score returns to zero.",
+              "evidence": ["image"],
+              "tolerance": "Exact integer value."
+            }
+          ]
+        }
+      ],
+      "hidden_parents": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# Python environments and local development
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+dist/
+/build/
+.DS_Store
+.idea/
+.vscode/
+
+# Local configuration and access credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Private inputs, execution workspaces and generated reports
+/data/
+/sandbox/
+/OUTPUT_DATA/
+/results/
+/output/
+/runs/
+/pack/
+/packs/
+/input/
+/batch_import_games/
+*.log
+*.sqlite*
+*.db
+*.db-*
+*.db.*
+*.pid
+app/services/.browser_port
+ws.git/
