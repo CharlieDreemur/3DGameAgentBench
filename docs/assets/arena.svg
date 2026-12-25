@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="34" viewBox="0 0 144 34">
+  <title>Play in Arena</title>
+  <rect width="144" height="34" rx="8" fill="#9C480D"/>
+  <g transform="translate(13 8) scale(.75)" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M7 6h10q3 0 4 5l1 6q-1 4-4 1l-3-3H9l-3 3q-3 3-4-1l1-6q1-5 4-5z M6 11h4 M8 9v4 M15 12h.2 M18 10h.2"/></g>
+  <text x="39" y="22" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Play in Arena</text>
+</svg>

@@ -1,16 +1,27 @@
-# 3DGameAgentBench
+<h1 align="center">3DGameAgentBench</h1>
+<p align="center"><strong>Evaluating Coding Agents under Changing Game Requirements</strong></p>
 
-**Evaluating Coding Agents under Changing Game Requirements**
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.41291"><img src="docs/assets/paper.svg" alt="Paper on arXiv"></a>
+  <a href="https://3dgameagentbench.github.io/"><img src="docs/assets/project.svg" alt="Project website"></a>
+  <a href="https://3dgameagentbench.github.io/#leaderboard"><img src="docs/assets/leaderboard.svg" alt="Leaderboard"></a>
+  <a href="https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/"><img src="docs/assets/arena.svg" alt="Play in Arena"></a>
+</p>
+<p align="center"><a href="README.zh-CN.md">中文说明</a> · <a href="#benchmark-at-a-glance">Benchmark</a> · <a href="#results">Results</a> · <a href="#quick-start">Quick start</a> · <a href="https://arxiv.org/bibtex/2612.41291">BibTeX</a></p>
 
-[Project](https://3dgameagentbench.github.io/) · [Leaderboard](https://3dgameagentbench.github.io/#leaderboard) · [中文说明](README.zh-CN.md) · [Runner](authoring_module/README.md) · [Scoring CLI](scripts/README.md) · [Scoring API](app/README.md)
+**How well can coding agents develop a game over many turns as users add, revise, or withdraw requirements?**
 
-Can a coding agent change a game without breaking the features players already use? In 3DGameAgentBench, an agent develops one browser game over a sequence of requests. Each round starts from the existing workspace and produces a playable checkpoint. The evaluator runs the game in Chromium and checks behavior against supplied criteria.
+[![The 65 games across nine genres and the overall leaderboard for 25 agent configurations](docs/assets/overview.png)](https://3dgameagentbench.github.io/#leaderboard)
 
-The [two-round example](examples/tasks/T001/) starts with a cube that rotates and scores a point when the player presses Space. The second request changes its color and adds a reset button. The new button should work, and Space should still score a point.
+Of the 53 builds that passed every final-turn test, **25 failed at least one earlier test**. [See the results](#results) or [run the two-round example](#quick-start).
 
 ## Benchmark at a glance
 
-The study covers **65 games**, **529 requests** and **25 model–harness configurations**. A game spans 5–11 requests. The table counts checks across one configuration's 65 delivered games.
+Each agent works in one game project for **5–11 turns**. The runner saves a playable checkpoint after each request. Across **65 browser-based 3D games**, the benchmark contains **529 requests** and **1,071 tests**.
+
+![Five builds of Expedition Survival, from the forest to the temple. Food carries over throughout, while the distance display disappears on turn five.](docs/assets/expedition.png)
+
+In *Expedition Survival*, the player must carry food between stages. On turn five, the user asks to hide the distance to the destination. The evaluator now checks that the distance is gone **and** the food still carries over.
 
 | Checks applied to the delivered build | Games | Functional modules | Checks |
 | --- | ---: | ---: | ---: |
@@ -18,11 +29,53 @@ The study covers **65 games**, **529 requests** and **25 model–harness configu
 | Earlier requirements still in force | 61 | 244 | 491 |
 | Combined | 65 | 443 | 1,071 |
 
-An earlier requirement can fail at delivery because it never worked or because a later edit broke it. To distinguish those cases, test the earlier build under equivalent conditions and confirm the requirement still applies.
+<details>
+<summary><strong>How the browser tests work</strong></summary>
+
+![From changing requests to playable checkpoints, browser actions, evidence and test outcomes](docs/assets/evaluation.png)
+
+The evaluator runs a build in Chromium, sends player inputs and records the resulting state and frames. For example, a player with three food units should be unable to open a door that requires five. The test checks both the refusal message and whether the player can walk through.
+
+Only the delivered build contributes to the leaderboard. We replay selected checks on earlier builds to see when a failure appeared and whether a requested change persisted. A regression requires evidence that the feature previously worked under the same rule.
+
+</details>
+
+## Results
+
+**The top two swap places on the same delivered games.** GPT-6.2-Astra leads on final-turn tests. Including earlier requirements still in force puts GPT-6.3-Astra first overall.
+
+Top five of 25 configurations by overall Module Score (%). Each column is fitted separately. Bold marks the highest score in each column.
+
+| Model | Harness | Overall | Earlier turns | Final turn |
+| --- | --- | ---: | ---: | ---: |
+| GPT-6.3-Astra | Codex | **68.27** | **80.11** | 53.28 |
+| GPT-6.2-Astra | Codex | 67.75 | 77.45 | **55.13** |
+| GPT-6.2-Sol | Codex | 64.36 | 77.24 | 48.46 |
+| Gemini-4-Neon | Antigravity | 59.08 | 77.87 | 38.19 |
+| GPT-6-Astra | Codex | 58.06 | 72.43 | 40.52 |
+
+[Full leaderboard](https://3dgameagentbench.github.io/#leaderboard) · [All 25 configurations and seven metrics (CSV)](docs/leaderboard.csv) · [Paper, Table 4](https://arxiv.org/pdf/2612.41291)
+
+- **Earlier requirements.** Of 1,525 builds evaluated with both suites, 53 passed every final-turn test. Of those, 25 failed at least one earlier test, 16 passed all earlier tests, and 12 had unresolved checks with no confirmed failure.
+- **Revised rules.** In a separate study of 19 changes, 72 of 76 runs met the new rule when it took effect. All 72 continued to meet it at every subsequent check through delivery.
+- **Player preferences.** Across 11 configurations in 2,301 blind comparisons, overall Module Score and human Elo had a Spearman correlation of **0.891**.
+
+<details>
+<summary><strong>Which earlier requirements did the final-turn tests miss?</strong></summary>
+
+![Earlier test outcomes by final-turn result and counts of earlier failures by subsystem](docs/assets/earlier-tests.png)
+
+Core mechanics accounted for the most affected builds. Among the 25 builds that passed the final-turn suite but failed an earlier test, 16 had a failure in core mechanics. A build can have failures in several subsystems.
+
+</details>
+
+## Quick start
+
+[Runner](authoring_module/README.md) · [Scoring CLI](scripts/README.md) · [Scoring API](app/README.md)
 
 This repository contains the **runner**, **evaluator**, and a synthetic example. Full benchmark inputs, official scoring packs and model submissions are separate data. The identifier `T001` below belongs to the example.
 
-## Quick start
+The [two-round example](examples/tasks/T001/) starts with a cube that rotates and scores a point when the player presses Space. The second request changes its color and adds a reset button. The new button should work, and Space should still score a point.
 
 Use Python 3.12 or newer and [uv](https://docs.astral.sh/uv/). Run commands from the checkout root. The shell examples use Bash or Zsh.
 

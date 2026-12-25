@@ -1,0 +1,26 @@
+Model,Harness,Overall Module Score (%),Overall Atom Pass (%),Overall Game Pass (%),Earlier-turn Module Score (%),Earlier-turn Atom Pass (%),Final-turn Module Score (%),Final-turn Atom Pass (%)
+GPT-6.3-Astra,Codex,68.27,83.86,15.20,80.11,89.09,53.28,79.15
+GPT-6.2-Astra,Codex,67.75,83.54,11.34,77.45,87.43,55.13,80.21
+GPT-6.2-Sol,Codex,64.36,81.41,11.50,77.24,87.29,48.46,76.25
+Gemini-4-Neon,Antigravity,59.08,77.91,10.13,77.87,87.69,38.19,69.25
+GPT-6-Astra,Codex,58.06,77.21,7.15,72.43,84.18,40.52,70.95
+DeepSeek-V4.1-Flash-1214,DeepSeek Harness,55.80,75.61,7.22,74.11,85.28,35.34,67.06
+Claude-Opus-5.5,Claude Code,55.66,75.51,3.34,72.03,83.91,36.46,67.94
+Kimi-K3.1-Pro,Kimi CLI,54.19,74.45,8.16,71.78,83.74,34.31,66.23
+MiniMax-M4,MiniMax CLI,53.71,74.09,4.48,67.88,81.10,36.27,67.79
+GLM-5.4,ZCode,52.95,73.53,4.18,68.94,81.83,34.28,66.20
+Step-5,StepCode,49.86,71.18,3.43,64.42,78.68,32.24,64.51
+DeepSeek-V4.1-Flash-1017,DeepSeek Harness,47.01,68.91,3.06,57.40,73.52,32.89,65.06
+GLM-5.3,ZCode,46.60,68.58,3.51,60.21,75.63,29.90,62.46
+Step-5-Preview,OpenCode,44.55,66.88,2.04,58.21,74.13,27.80,60.52
+Qwen4-Max,Qoder CLI,43.81,66.25,3.97,58.21,74.13,26.64,59.40
+Qwen3.8-Max-0902,Qoder CLI,42.68,65.28,2.01,53.10,70.18,28.53,61.21
+GPT-5.6-Sol,Codex,40.08,62.98,2.78,52.97,70.08,24.14,56.86
+Hy4,WorkBuddy,40.08,62.98,2.09,51.61,68.99,25.02,57.77
+GLM-5.3-Flash,ZCode,38.71,61.72,1.61,55.36,71.95,20.46,52.76
+DeepSeek-V4-Flash-Vision-Exp,DeepSeek Harness,38.69,61.71,3.63,52.79,69.93,21.98,54.51
+DeepSeek-V4-Pro,DeepSeek Harness,36.28,59.44,3.78,47.65,65.74,21.56,54.04
+MiniMax-M3.1-Flash-Preview,MiniMax CLI,34.29,57.49,0.72,50.08,67.75,17.09,48.54
+MiMo-V2.6-Pro,MiMo CLI,34.07,57.28,1.39,47.50,65.61,18.26,50.05
+Kimi-K3,Kimi CLI,32.89,56.09,1.07,54.13,70.99,13.31,43.06
+LongCat-2.5-Preview,Claude Code,32.50,55.68,1.09,44.35,62.91,17.81,49.48

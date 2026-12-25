@@ -1,14 +1,27 @@
-# 3DGameAgentBench
+<h1 align="center">3DGameAgentBench</h1>
+<p align="center"><strong>在不断变化的游戏需求下评估编程智能体</strong></p>
 
-[English](README.md) · [项目主页](https://3dgameagentbench.github.io/) · [排行榜](https://3dgameagentbench.github.io/#leaderboard) · [跑题器手册](authoring_module/README.md) · [评分命令](scripts/README.md) · [评分 API](app/README.md)
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.41291"><img src="docs/assets/paper.svg" alt="Paper on arXiv"></a>
+  <a href="https://3dgameagentbench.github.io/"><img src="docs/assets/project.svg" alt="Project website"></a>
+  <a href="https://3dgameagentbench.github.io/#leaderboard"><img src="docs/assets/leaderboard.svg" alt="Leaderboard"></a>
+  <a href="https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/"><img src="docs/assets/arena.svg" alt="Play in Arena"></a>
+</p>
+<p align="center"><a href="README.md">English</a> · <a href="#基准规模">基准规模</a> · <a href="#实验结果">实验结果</a> · <a href="#从零跑通">快速开始</a> · <a href="https://arxiv.org/bibtex/2612.41291">BibTeX</a></p>
 
-当用户持续提出新需求，编程智能体能否改好游戏，同时保住原有功能？在 3DGameAgentBench 中，智能体沿用同一份游戏工程逐轮开发。跑题器保存每次交付的检查点，评分器在 Chromium 中运行指定版本，依据给定的评分包检查实际行为。
+**当用户在多轮对话中不断新增、修改或撤销需求，编程智能体能否在持续开发同一款游戏时满足所有仍然有效的需求？**
 
-[两轮示例](examples/tasks/T001/)要求玩家按空格让立方体旋转并加一分。第二轮要求改变颜色、增加重置按钮。此时，除了验证按钮能否清零，还可以回到上一轮的问题，检查空格键是否仍能加分。
+[![65 款游戏的九类题材分布与 25 组智能体配置的总榜](docs/assets/overview.png)](https://3dgameagentbench.github.io/#leaderboard)
+
+在通过全部末轮测试的 53 个交付版本中，**25 个**仍有早期需求未通过测试。[查看实验结果](#实验结果)或[在本地跑通两轮示例](#从零跑通)。
 
 ## 基准规模
 
-论文评测了 25 组模型与运行工具组合。每组完成 65 款游戏，共 529 轮请求，每款游戏 5–11 轮。下表按一组模型的全部交付版本统计。
+智能体在同一个游戏工程中连续开发 **5–11 轮**，每轮结束后，跑题器保存一个可玩的版本。基准覆盖 **65 款 3D 网页游戏**，共 **529 次用户请求**和 **1,071 项测试**。
+
+![Expedition Survival 从森林到神庙的五个版本。食物始终需要跨关保留，第五轮起隐藏距离。](docs/assets/expedition.png)
+
+在《Expedition Survival》中，玩家进入下一关时需要保留食物。第五轮，用户要求隐藏到目的地的距离。此时，评测既要检查距离是否已经隐藏，也要确认**食物仍然能带到下一关**。
 
 | 交付版本上检查的要求 | 游戏 | 功能模块 | 检查项 |
 | --- | ---: | ---: | ---: |
@@ -16,11 +29,53 @@
 | 交付时仍有效的早轮要求 | 61 | 244 | 491 |
 | 合计 | 65 | 443 | 1,071 |
 
-早轮要求在交付时失败，可能是最初就没实现，也可能是后续修改导致功能丢失。判断回归需要确认要求仍然适用，并在可比条件下复测早期版本。
+<details>
+<summary><strong>浏览器如何验证游戏行为？</strong></summary>
+
+![评测流程涵盖逐轮需求、可玩版本、浏览器操作、证据和测试判定](docs/assets/evaluation.png)
+
+评测器在 Chromium 中运行游戏，模拟玩家操作，记录游戏状态与画面。例如，一扇门需要五份食物才能打开，而玩家只有三份。除了检查提示信息，还要实际操控角色向前走，确认玩家无法穿过这扇门。
+
+排行榜只使用交付版本的得分。我们在早期版本上回放选定的测试，定位失败首次出现的时间，检查修改在后续轮次能否保持。要确认发生了功能回退，还需要证据表明这项功能此前在同样的规则下正常工作。
+
+</details>
+
+## 实验结果
+
+**同一批交付版本，加入早期需求后，前两名互换了位置。** GPT-6.2-Astra 在末轮测试中领先，加入仍然有效的早期需求后，GPT-6.3-Astra 的总体得分最高。
+
+下表按总体模块得分（Module Score，%）列出 25 组配置中的前五名。各列独立拟合，粗体表示该列最高分。
+
+| 模型 | 运行工具 | 总体 | 早期需求 | 末轮需求 |
+| --- | --- | ---: | ---: | ---: |
+| GPT-6.3-Astra | Codex | **68.27** | **80.11** | 53.28 |
+| GPT-6.2-Astra | Codex | 67.75 | 77.45 | **55.13** |
+| GPT-6.2-Sol | Codex | 64.36 | 77.24 | 48.46 |
+| Gemini-4-Neon | Antigravity | 59.08 | 77.87 | 38.19 |
+| GPT-6-Astra | Codex | 58.06 | 72.43 | 40.52 |
+
+[完整排行榜](https://3dgameagentbench.github.io/#leaderboard) · [25 组配置与七项指标（CSV）](docs/leaderboard.csv) · [论文表 4](https://arxiv.org/pdf/2612.41291)
+
+- **早期需求。** 1,525 个交付版本同时接受两套测试，其中 53 个通过了所有末轮测试。在这 53 个版本中，25 个至少有一项早期测试失败，16 个通过了全部早期测试，另有 12 个没有确认失败，但部分结果无法判定。
+- **需求变更。** 在单独回放的 19 次规则变更中，76 条运行轨迹有 72 条在变更当轮满足新规则。这 72 条轨迹在之后的每次检查中均满足该规则，直至交付。
+- **玩家偏好。** 在参与 2,301 次盲测比较的 11 组配置中，总体模块得分与玩家 Elo 排名的 Spearman 相关系数为 **0.891**。
+
+<details>
+<summary><strong>末轮测试容易漏掉哪些早期需求？</strong></summary>
+
+![按末轮测试结果分组的早期测试表现，以及不同子系统的失败数量](docs/assets/earlier-tests.png)
+
+受影响最多的是核心玩法。在通过全部末轮测试但至少有一项早期测试失败的 25 个版本中，16 个涉及核心玩法。一个版本可能在多个子系统中出现问题。
+
+</details>
+
+## 从零跑通
+
+[跑题器手册](authoring_module/README.md) · [评分命令](scripts/README.md) · [评分 API](app/README.md)
 
 本仓库提供完整的跑题和评分运行代码，以及用于验证流程的合成示例。运行正式评估时，需要另行准备题库、评分包和模型交付产物。以下 `T001` 是示例编号。
 
-## 从零跑通
+[两轮示例](examples/tasks/T001/)要求玩家按空格让立方体旋转并加一分。第二轮要求改变颜色、增加重置按钮。此时，除了验证按钮能否清零，还可以回到上一轮的问题，检查空格键是否仍能加分。
 
 使用 Python 3.12 或更新版本和 [uv](https://docs.astral.sh/uv/)。以下命令适用于 Bash 或 Zsh。
 
